@@ -1,779 +1,772 @@
 {
-  "generated_at": "2026-12-31T18:56:58Z",
-  "whale_list_generated_at": "2026-12-31T14:23:44Z",
-  "whale_count": 9,
+  "generated_at": "2027-01-01T00:11:03Z",
+  "whale_list_generated_at": "2026-12-31T23:29:55Z",
+  "whale_count": 10,
   "whale_count_attempted": 75,
   "errors": 0,
   "aggregate": {
-    "total_notional": 582876728.99,
-    "total_long_notional": 43916931.79,
-    "total_short_notional": 538959797.2,
-    "long_pct": 7.5,
-    "short_pct": 92.5
+    "total_notional": 582806966.63,
+    "total_long_notional": 44522221.42,
+    "total_short_notional": 538284745.21,
+    "long_pct": 7.6,
+    "short_pct": 92.4
   },
   "by_coin": {
     "BTC": {
-      "long_notional": 0.0,
-      "short_notional": 292020130.07,
-      "net_notional": -292020130.07,
-      "long_count": 0,
+      "long_notional": 124087.86,
+      "short_notional": 286124360.83,
+      "net_notional": -286000272.97,
+      "long_count": 1,
       "short_count": 7
     },
     "ETH": {
-      "long_notional": 127041.69,
-      "short_notional": 94923555.7,
-      "net_notional": -94796514.01,
-      "long_count": 2,
-      "short_count": 5
+      "long_notional": 36289.85,
+      "short_notional": 99931084.25,
+      "net_notional": -99894794.4,
+      "long_count": 1,
+      "short_count": 6
     },
     "HYPE": {
-      "long_notional": 22419278.94,
-      "short_notional": 35598643.94,
-      "net_notional": -13179365.01,
-      "long_count": 4,
-      "short_count": 4
+      "long_notional": 23341471.31,
+      "short_notional": 36008811.29,
+      "net_notional": -12667339.99,
+      "long_count": 3,
+      "short_count": 5
     },
     "SOL": {
-      "long_notional": 658865.43,
-      "short_notional": 30428493.05,
-      "net_notional": -29769627.62,
+      "long_notional": 622493.3,
+      "short_notional": 33390779.82,
+      "net_notional": -32768286.52,
       "long_count": 3,
       "short_count": 4
     },
-    "ZEC": {
-      "long_notional": 844899.03,
-      "short_notional": 12684936.51,
-      "net_notional": -11840037.48,
-      "long_count": 2,
-      "short_count": 6
-    },
     "XMR": {
-      "long_notional": 3239755.99,
-      "short_notional": 8070825.87,
-      "net_notional": -4831069.88,
+      "long_notional": 3257540.19,
+      "short_notional": 8591311.19,
+      "net_notional": -5333771.0,
       "long_count": 1,
       "short_count": 3
     },
     "AAVE": {
-      "long_notional": 167004.21,
-      "short_notional": 10807938.88,
-      "net_notional": -10640934.67,
+      "long_notional": 169723.95,
+      "short_notional": 10979098.06,
+      "net_notional": -10809374.11,
       "long_count": 1,
       "short_count": 4
     },
     "XRP": {
-      "long_notional": 7206631.23,
-      "short_notional": 2128257.32,
-      "net_notional": 5078373.91,
+      "long_notional": 7231049.22,
+      "short_notional": 2119008.56,
+      "net_notional": 5112040.66,
+      "long_count": 4,
+      "short_count": 3
+    },
+    "ZEC": {
+      "long_notional": 569092.88,
+      "short_notional": 8038148.36,
+      "net_notional": -7469055.47,
       "long_count": 3,
-      "short_count": 4
+      "short_count": 5
     },
     "NEAR": {
       "long_notional": 0.0,
-      "short_notional": 8228069.17,
-      "net_notional": -8228069.17,
+      "short_notional": 8307616.52,
+      "net_notional": -8307616.52,
       "long_count": 0,
       "short_count": 7
     },
     "PUMP": {
-      "long_notional": 4953.0,
-      "short_notional": 7591478.44,
-      "net_notional": -7586525.44,
-      "long_count": 1,
-      "short_count": 5
+      "long_notional": 5047.93,
+      "short_notional": 7928955.39,
+      "net_notional": -7923907.46,
+      "long_count": 2,
+      "short_count": 4
     },
     "DOGE": {
       "long_notional": 0.0,
-      "short_notional": 4547765.91,
-      "net_notional": -4547765.91,
+      "short_notional": 4544603.67,
+      "net_notional": -4544603.67,
       "long_count": 0,
       "short_count": 6
     },
     "ENA": {
-      "long_notional": 15.14,
-      "short_notional": 3613641.85,
-      "net_notional": -3613626.71,
+      "long_notional": 15.21,
+      "short_notional": 3630684.72,
+      "net_notional": -3630669.51,
       "long_count": 1,
       "short_count": 6
     },
     "LIT": {
-      "long_notional": 1471286.61,
-      "short_notional": 532054.92,
-      "net_notional": 939231.69,
+      "long_notional": 1504887.38,
+      "short_notional": 842915.13,
+      "net_notional": 661972.25,
       "long_count": 3,
       "short_count": 1
     },
     "UNI": {
       "long_notional": 0.0,
-      "short_notional": 1877825.25,
-      "net_notional": -1877825.25,
+      "short_notional": 1883171.57,
+      "net_notional": -1883171.57,
       "long_count": 0,
       "short_count": 6
     },
-    "VVV": {
-      "long_notional": 9238.69,
-      "short_notional": 1779541.08,
-      "net_notional": -1770302.38,
-      "long_count": 2,
-      "short_count": 4
-    },
-    "WLD": {
-      "long_notional": 383003.47,
-      "short_notional": 1373230.01,
-      "net_notional": -990226.54,
-      "long_count": 1,
-      "short_count": 3
-    },
     "LINK": {
-      "long_notional": 164770.52,
-      "short_notional": 1526436.41,
-      "net_notional": -1361665.89,
+      "long_notional": 179504.61,
+      "short_notional": 1536353.47,
+      "net_notional": -1356848.86,
       "long_count": 2,
       "short_count": 2
     },
-    "kPEPE": {
-      "long_notional": 0.0,
-      "short_notional": 1583347.67,
-      "net_notional": -1583347.67,
-      "long_count": 0,
+    "WLD": {
+      "long_notional": 285337.94,
+      "short_notional": 1379936.99,
+      "net_notional": -1094599.05,
+      "long_count": 1,
+      "short_count": 3
+    },
+    "VVV": {
+      "long_notional": 76.85,
+      "short_notional": 1655541.82,
+      "net_notional": -1655464.97,
+      "long_count": 1,
       "short_count": 5
     },
     "LTC": {
       "long_notional": 0.0,
-      "short_notional": 1491065.12,
-      "net_notional": -1491065.12,
+      "short_notional": 1516667.28,
+      "net_notional": -1516667.28,
       "long_count": 0,
       "short_count": 3
     },
+    "kPEPE": {
+      "long_notional": 0.0,
+      "short_notional": 1504275.65,
+      "net_notional": -1504275.65,
+      "long_count": 0,
+      "short_count": 5
+    },
     "CASHCAT": {
       "long_notional": 0.0,
-      "short_notional": 1226059.04,
-      "net_notional": -1226059.04,
+      "short_notional": 1257653.82,
+      "net_notional": -1257653.82,
       "long_count": 0,
       "short_count": 3
     },
     "TRX": {
-      "long_notional": 1129865.57,
-      "short_notional": 63729.08,
-      "net_notional": 1066136.49,
+      "long_notional": 1135900.55,
+      "short_notional": 63662.29,
+      "net_notional": 1072238.26,
       "long_count": 1,
       "short_count": 2
     },
     "XPL": {
-      "long_notional": 0.0,
-      "short_notional": 1108182.57,
-      "net_notional": -1108182.57,
-      "long_count": 0,
-      "short_count": 6
+      "long_notional": 323.11,
+      "short_notional": 1182605.99,
+      "net_notional": -1182282.88,
+      "long_count": 1,
+      "short_count": 5
+    },
+    "MON": {
+      "long_notional": 15928.61,
+      "short_notional": 1033219.2,
+      "net_notional": -1017290.59,
+      "long_count": 1,
+      "short_count": 3
     },
     "TAO": {
-      "long_notional": 23467.23,
-      "short_notional": 1071623.31,
-      "net_notional": -1048156.08,
+      "long_notional": 23453.77,
+      "short_notional": 1023841.44,
+      "net_notional": -1000387.67,
       "long_count": 2,
       "short_count": 4
     },
-    "MON": {
-      "long_notional": 0.0,
-      "short_notional": 1034767.14,
-      "net_notional": -1034767.14,
-      "long_count": 0,
-      "short_count": 4
-    },
     "ASTER": {
-      "long_notional": 43543.04,
-      "short_notional": 957966.62,
-      "net_notional": -914423.58,
+      "long_notional": 43622.87,
+      "short_notional": 959584.43,
+      "net_notional": -915961.55,
       "long_count": 1,
       "short_count": 4
     },
     "ADA": {
-      "long_notional": 738346.92,
-      "short_notional": 224669.65,
-      "net_notional": 513677.27,
+      "long_notional": 746116.16,
+      "short_notional": 236058.17,
+      "net_notional": 510057.99,
       "long_count": 1,
       "short_count": 2
     },
     "CC": {
       "long_notional": 0.0,
-      "short_notional": 839799.07,
-      "net_notional": -839799.07,
+      "short_notional": 876410.44,
+      "net_notional": -876410.44,
       "long_count": 0,
       "short_count": 1
     },
     "WLFI": {
-      "long_notional": 674981.17,
-      "short_notional": 106962.38,
-      "net_notional": 568018.79,
+      "long_notional": 687705.06,
+      "short_notional": 118252.01,
+      "net_notional": 569453.05,
       "long_count": 1,
       "short_count": 3
     },
+    "PAXG": {
+      "long_notional": 642692.21,
+      "short_notional": 115467.77,
+      "net_notional": 527224.44,
+      "long_count": 3,
+      "short_count": 2
+    },
     "ZRO": {
       "long_notional": 0.0,
-      "short_notional": 758377.9,
-      "net_notional": -758377.9,
+      "short_notional": 744612.88,
+      "net_notional": -744612.88,
       "long_count": 0,
       "short_count": 5
     },
-    "PAXG": {
-      "long_notional": 579739.48,
-      "short_notional": 115960.0,
-      "net_notional": 463779.49,
-      "long_count": 3,
+    "SUI": {
+      "long_notional": 36151.63,
+      "short_notional": 661900.91,
+      "net_notional": -625749.28,
+      "long_count": 2,
       "short_count": 2
     },
     "TIA": {
       "long_notional": 0.0,
-      "short_notional": 674173.38,
-      "net_notional": -674173.38,
+      "short_notional": 678083.61,
+      "net_notional": -678083.61,
       "long_count": 0,
       "short_count": 2
     },
     "VIRTUAL": {
-      "long_notional": 67225.13,
-      "short_notional": 604180.16,
-      "net_notional": -536955.04,
+      "long_notional": 67505.08,
+      "short_notional": 606353.23,
+      "net_notional": -538848.15,
       "long_count": 1,
       "short_count": 2
     },
-    "SUI": {
-      "long_notional": 35730.63,
-      "short_notional": 618175.24,
-      "net_notional": -582444.61,
-      "long_count": 2,
-      "short_count": 2
-    },
     "TRUMP": {
-      "long_notional": 605485.77,
-      "short_notional": 194.72,
-      "net_notional": 605291.05,
+      "long_notional": 610146.83,
+      "short_notional": 197.36,
+      "net_notional": 609949.46,
       "long_count": 3,
       "short_count": 1
     },
     "FARTCOIN": {
-      "long_notional": 17802.19,
-      "short_notional": 523983.32,
-      "net_notional": -506181.13,
-      "long_count": 1,
-      "short_count": 5
+      "long_notional": 18373.93,
+      "short_notional": 531698.34,
+      "net_notional": -513324.4,
+      "long_count": 2,
+      "short_count": 4
     },
-    "AVAX": {
-      "long_notional": 478384.56,
-      "short_notional": 54273.16,
-      "net_notional": 424111.4,
-      "long_count": 3,
-      "short_count": 1
+    "PENGU": {
+      "long_notional": 183229.07,
+      "short_notional": 360918.55,
+      "net_notional": -177689.48,
+      "long_count": 2,
+      "short_count": 2
     },
     "BNB": {
-      "long_notional": 548.17,
-      "short_notional": 530736.06,
-      "net_notional": -530187.89,
-      "long_count": 1,
-      "short_count": 5
+      "long_notional": 1848.72,
+      "short_notional": 535449.51,
+      "net_notional": -533600.78,
+      "long_count": 2,
+      "short_count": 4
     },
     "ONDO": {
-      "long_notional": 231994.81,
-      "short_notional": 275489.94,
-      "net_notional": -43495.13,
+      "long_notional": 228678.65,
+      "short_notional": 275305.76,
+      "net_notional": -46627.11,
       "long_count": 2,
       "short_count": 3
     },
     "ETHFI": {
       "long_notional": 2.9,
-      "short_notional": 499193.33,
-      "net_notional": -499190.43,
-      "long_count": 1,
-      "short_count": 3
-    },
-    "PENGU": {
-      "long_notional": 184215.98,
-      "short_notional": 305510.31,
-      "net_notional": -121294.33,
-      "long_count": 2,
-      "short_count": 2
-    },
-    "SPX": {
-      "long_notional": 79027.15,
-      "short_notional": 404521.05,
-      "net_notional": -325493.9,
+      "short_notional": 499476.23,
+      "net_notional": -499473.33,
       "long_count": 1,
       "short_count": 3
     },
     "CRV": {
-      "long_notional": 34362.42,
-      "short_notional": 448907.03,
-      "net_notional": -414544.61,
+      "long_notional": 34598.29,
+      "short_notional": 453505.26,
+      "net_notional": -418906.97,
       "long_count": 1,
+      "short_count": 2
+    },
+    "SPX": {
+      "long_notional": 78980.27,
+      "short_notional": 400731.97,
+      "net_notional": -321751.7,
+      "long_count": 1,
+      "short_count": 3
+    },
+    "AVAX": {
+      "long_notional": 386711.17,
+      "short_notional": 54527.8,
+      "net_notional": 332183.37,
+      "long_count": 3,
+      "short_count": 1
+    },
+    "LDO": {
+      "long_notional": 0.0,
+      "short_notional": 435093.77,
+      "net_notional": -435093.77,
+      "long_count": 0,
       "short_count": 2
     },
     "STRK": {
       "long_notional": 0.0,
-      "short_notional": 447322.32,
-      "net_notional": -447322.32,
+      "short_notional": 421327.94,
+      "net_notional": -421327.94,
       "long_count": 0,
       "short_count": 3
-    },
-    "LDO": {
-      "long_notional": 0.0,
-      "short_notional": 435371.52,
-      "net_notional": -435371.52,
-      "long_count": 0,
-      "short_count": 2
-    },
-    "MET": {
-      "long_notional": 30641.99,
-      "short_notional": 361412.17,
-      "net_notional": -330770.18,
-      "long_count": 1,
-      "short_count": 1
     },
     "kBONK": {
       "long_notional": 0.0,
-      "short_notional": 379664.87,
-      "net_notional": -379664.87,
+      "short_notional": 379583.73,
+      "net_notional": -379583.73,
       "long_count": 0,
       "short_count": 3
     },
+    "MET": {
+      "long_notional": 29960.82,
+      "short_notional": 325446.68,
+      "net_notional": -295485.85,
+      "long_count": 1,
+      "short_count": 1
+    },
     "USELESS": {
-      "long_notional": 50117.09,
-      "short_notional": 316879.22,
-      "net_notional": -266762.13,
-      "long_count": 2,
-      "short_count": 2
+      "long_notional": 39683.42,
+      "short_notional": 311239.19,
+      "net_notional": -271555.76,
+      "long_count": 1,
+      "short_count": 3
     },
     "ARB": {
-      "long_notional": 136555.95,
-      "short_notional": 166707.38,
-      "net_notional": -30151.43,
+      "long_notional": 151582.01,
+      "short_notional": 167653.09,
+      "net_notional": -16071.08,
       "long_count": 1,
       "short_count": 3
     },
     "POL": {
       "long_notional": 0.0,
-      "short_notional": 299824.45,
-      "net_notional": -299824.45,
+      "short_notional": 298981.02,
+      "net_notional": -298981.02,
       "long_count": 0,
       "short_count": 2
     },
     "BCH": {
-      "long_notional": 63139.23,
-      "short_notional": 164794.63,
-      "net_notional": -101655.4,
+      "long_notional": 63125.49,
+      "short_notional": 164758.77,
+      "net_notional": -101633.28,
       "long_count": 1,
       "short_count": 1
     },
     "EIGEN": {
-      "long_notional": 35093.6,
-      "short_notional": 188314.5,
-      "net_notional": -153220.9,
+      "long_notional": 34887.17,
+      "short_notional": 187586.79,
+      "net_notional": -152699.63,
       "long_count": 1,
       "short_count": 1
     },
     "HBAR": {
       "long_notional": 0.0,
-      "short_notional": 218707.49,
-      "net_notional": -218707.49,
+      "short_notional": 219200.09,
+      "net_notional": -219200.09,
       "long_count": 0,
       "short_count": 1
     },
     "FIL": {
-      "long_notional": 203665.45,
-      "short_notional": 8835.88,
-      "net_notional": 194829.58,
+      "long_notional": 205649.46,
+      "short_notional": 8918.78,
+      "net_notional": 196730.67,
       "long_count": 1,
       "short_count": 1
     },
     "AVNT": {
-      "long_notional": 82581.92,
-      "short_notional": 111285.74,
-      "net_notional": -28703.82,
+      "long_notional": 86804.78,
+      "short_notional": 112866.37,
+      "net_notional": -26061.58,
       "long_count": 1,
       "short_count": 1
     },
     "RUNE": {
-      "long_notional": 178797.07,
+      "long_notional": 178532.47,
       "short_notional": 0.0,
-      "net_notional": 178797.07,
+      "net_notional": 178532.47,
       "long_count": 1,
       "short_count": 0
     },
     "INJ": {
       "long_notional": 0.0,
-      "short_notional": 177462.71,
-      "net_notional": -177462.71,
-      "long_count": 0,
-      "short_count": 3
-    },
-    "GRAM": {
-      "long_notional": 0.0,
-      "short_notional": 172254.26,
-      "net_notional": -172254.26,
+      "short_notional": 177446.18,
+      "net_notional": -177446.18,
       "long_count": 0,
       "short_count": 3
     },
     "MELANIA": {
-      "long_notional": 169893.5,
-      "short_notional": 230.16,
-      "net_notional": 169663.34,
+      "long_notional": 171303.22,
+      "short_notional": 232.12,
+      "net_notional": 171071.09,
       "long_count": 2,
       "short_count": 1
     },
     "DOT": {
-      "long_notional": 166776.27,
+      "long_notional": 166549.89,
       "short_notional": 0.0,
-      "net_notional": 166776.27,
+      "net_notional": 166549.89,
       "long_count": 1,
       "short_count": 0
     },
+    "GRAM": {
+      "long_notional": 0.0,
+      "short_notional": 157047.64,
+      "net_notional": -157047.64,
+      "long_count": 0,
+      "short_count": 3
+    },
     "WIF": {
       "long_notional": 0.0,
-      "short_notional": 145819.16,
-      "net_notional": -145819.16,
+      "short_notional": 146406.06,
+      "net_notional": -146406.06,
       "long_count": 0,
       "short_count": 3
     },
     "PONS": {
-      "long_notional": 1564.06,
-      "short_notional": 137283.43,
-      "net_notional": -135719.37,
+      "long_notional": 1615.02,
+      "short_notional": 138768.8,
+      "net_notional": -137153.78,
       "long_count": 1,
       "short_count": 3
     },
+    "SEI": {
+      "long_notional": 24234.57,
+      "short_notional": 113851.94,
+      "net_notional": -89617.37,
+      "long_count": 1,
+      "short_count": 2
+    },
+    "2Z": {
+      "long_notional": 78581.2,
+      "short_notional": 58329.82,
+      "net_notional": 20251.38,
+      "long_count": 1,
+      "short_count": 2
+    },
     "PENDLE": {
       "long_notional": 0.0,
-      "short_notional": 132730.55,
-      "net_notional": -132730.55,
+      "short_notional": 133820.94,
+      "net_notional": -133820.94,
       "long_count": 0,
       "short_count": 1
     },
     "MORPHO": {
       "long_notional": 0.0,
-      "short_notional": 132593.21,
-      "net_notional": -132593.21,
+      "short_notional": 132311.91,
+      "net_notional": -132311.91,
       "long_count": 0,
-      "short_count": 2
-    },
-    "SEI": {
-      "long_notional": 24015.42,
-      "short_notional": 107401.57,
-      "net_notional": -83386.15,
-      "long_count": 1,
-      "short_count": 2
-    },
-    "2Z": {
-      "long_notional": 71295.86,
-      "short_notional": 56259.34,
-      "net_notional": 15036.52,
-      "long_count": 1,
       "short_count": 2
     },
     "COMP": {
       "long_notional": 0.0,
-      "short_notional": 124608.3,
-      "net_notional": -124608.3,
+      "short_notional": 125431.16,
+      "net_notional": -125431.16,
       "long_count": 0,
       "short_count": 1
     },
     "PYTH": {
       "long_notional": 0.0,
-      "short_notional": 120835.88,
-      "net_notional": -120835.88,
+      "short_notional": 123329.67,
+      "net_notional": -123329.67,
       "long_count": 0,
+      "short_count": 2
+    },
+    "ATOM": {
+      "long_notional": 27649.41,
+      "short_notional": 87830.25,
+      "net_notional": -60180.84,
+      "long_count": 1,
       "short_count": 2
     },
     "POPCAT": {
       "long_notional": 0.0,
-      "short_notional": 105140.65,
-      "net_notional": -105140.65,
+      "short_notional": 109123.1,
+      "net_notional": -109123.1,
       "long_count": 0,
       "short_count": 4
     },
     "MEGA": {
-      "long_notional": 6.9,
-      "short_notional": 98811.75,
-      "net_notional": -98804.84,
+      "long_notional": 6.87,
+      "short_notional": 98383.47,
+      "net_notional": -98376.6,
       "long_count": 1,
       "short_count": 1
     },
-    "ATOM": {
-      "long_notional": 27640.69,
-      "short_notional": 66089.91,
-      "net_notional": -38449.22,
-      "long_count": 1,
-      "short_count": 2
-    },
     "W": {
-      "long_notional": 91809.15,
+      "long_notional": 93304.41,
       "short_notional": 0.0,
-      "net_notional": 91809.15,
+      "net_notional": 93304.41,
       "long_count": 1,
       "short_count": 0
     },
-    "JUP": {
-      "long_notional": 48859.41,
-      "short_notional": 41891.85,
-      "net_notional": 6967.56,
-      "long_count": 1,
-      "short_count": 1
-    },
     "BIO": {
       "long_notional": 0.0,
-      "short_notional": 83189.95,
-      "net_notional": -83189.95,
+      "short_notional": 84476.98,
+      "net_notional": -84476.98,
       "long_count": 0,
       "short_count": 1
     },
+    "JUP": {
+      "long_notional": 0.0,
+      "short_notional": 83619.82,
+      "net_notional": -83619.82,
+      "long_count": 0,
+      "short_count": 2
+    },
     "SAGA": {
       "long_notional": 0.0,
-      "short_notional": 82426.22,
-      "net_notional": -82426.22,
+      "short_notional": 82950.27,
+      "net_notional": -82950.27,
       "long_count": 0,
       "short_count": 1
     },
     "STABLE": {
-      "long_notional": 76128.46,
-      "short_notional": 2323.16,
-      "net_notional": 73805.3,
+      "long_notional": 75905.86,
+      "short_notional": 2316.37,
+      "net_notional": 73589.49,
       "long_count": 1,
       "short_count": 1
     },
     "DYDX": {
       "long_notional": 0.0,
-      "short_notional": 72207.85,
-      "net_notional": -72207.85,
+      "short_notional": 73539.06,
+      "net_notional": -73539.06,
       "long_count": 0,
       "short_count": 1
     },
     "BABY": {
-      "long_notional": 63600.86,
-      "short_notional": 7178.71,
-      "net_notional": 56422.14,
+      "long_notional": 65347.18,
+      "short_notional": 7604.36,
+      "net_notional": 57742.81,
       "long_count": 1,
       "short_count": 1
     },
     "CFX": {
-      "long_notional": 70335.1,
+      "long_notional": 70769.05,
       "short_notional": 0.0,
-      "net_notional": 70335.1,
+      "net_notional": 70769.05,
       "long_count": 1,
       "short_count": 0
     },
     "GMX": {
       "long_notional": 0.0,
-      "short_notional": 61550.84,
-      "net_notional": -61550.84,
+      "short_notional": 62165.93,
+      "net_notional": -62165.93,
       "long_count": 0,
       "short_count": 1
     },
     "INIT": {
-      "long_notional": 38273.01,
-      "short_notional": 20816.51,
-      "net_notional": 17456.49,
+      "long_notional": 39292.31,
+      "short_notional": 21376.35,
+      "net_notional": 17915.96,
       "long_count": 1,
       "short_count": 2
     },
     "NIL": {
       "long_notional": 0.0,
-      "short_notional": 57657.05,
-      "net_notional": -57657.05,
+      "short_notional": 57518.97,
+      "net_notional": -57518.97,
       "long_count": 0,
       "short_count": 1
     },
     "kSHIB": {
       "long_notional": 0.0,
-      "short_notional": 56704.16,
-      "net_notional": -56704.16,
+      "short_notional": 57011.7,
+      "net_notional": -57011.7,
       "long_count": 0,
       "short_count": 3
     },
-    "APT": {
-      "long_notional": 55825.4,
-      "short_notional": 120.71,
-      "net_notional": 55704.69,
-      "long_count": 2,
-      "short_count": 1
-    },
     "APE": {
       "long_notional": 0.0,
-      "short_notional": 55250.37,
-      "net_notional": -55250.37,
+      "short_notional": 55735.31,
+      "net_notional": -55735.31,
       "long_count": 0,
       "short_count": 2
     },
+    "XLM": {
+      "long_notional": 39329.07,
+      "short_notional": 12054.49,
+      "net_notional": 27274.59,
+      "long_count": 1,
+      "short_count": 1
+    },
     "MEME": {
-      "long_notional": 45137.51,
-      "short_notional": 6941.71,
-      "net_notional": 38195.8,
+      "long_notional": 45020.87,
+      "short_notional": 4848.79,
+      "net_notional": 40172.08,
       "long_count": 1,
       "short_count": 1
     },
     "BERA": {
-      "long_notional": 49083.22,
+      "long_notional": 49839.48,
       "short_notional": 0.0,
-      "net_notional": 49083.22,
+      "net_notional": 49839.48,
       "long_count": 3,
       "short_count": 0
     },
     "KAITO": {
-      "long_notional": 48421.83,
+      "long_notional": 48573.42,
       "short_notional": 0.0,
-      "net_notional": 48421.83,
+      "net_notional": 48573.42,
       "long_count": 2,
       "short_count": 0
     },
     "kFLOKI": {
       "long_notional": 0.0,
-      "short_notional": 47786.84,
-      "net_notional": -47786.84,
+      "short_notional": 47511.16,
+      "net_notional": -47511.16,
       "long_count": 0,
       "short_count": 2
     },
     "ETC": {
       "long_notional": 0.0,
-      "short_notional": 46214.39,
-      "net_notional": -46214.39,
+      "short_notional": 46355.18,
+      "net_notional": -46355.18,
       "long_count": 0,
       "short_count": 1
     },
-    "XLM": {
-      "long_notional": 31768.61,
-      "short_notional": 12076.04,
-      "net_notional": 19692.57,
-      "long_count": 1,
-      "short_count": 1
+    "FET": {
+      "long_notional": 44641.75,
+      "short_notional": 0.0,
+      "net_notional": 44641.75,
+      "long_count": 2,
+      "short_count": 0
     },
     "MOODENG": {
-      "long_notional": 1217.89,
-      "short_notional": 42369.44,
-      "net_notional": -41151.55,
+      "long_notional": 1215.46,
+      "short_notional": 42285.02,
+      "net_notional": -41069.56,
       "long_count": 2,
       "short_count": 1
     },
-    "FET": {
-      "long_notional": 43443.77,
-      "short_notional": 0.0,
-      "net_notional": 43443.77,
-      "long_count": 1,
-      "short_count": 0
-    },
     "NOT": {
-      "long_notional": 32035.96,
-      "short_notional": 2737.71,
-      "net_notional": 29298.25,
+      "long_notional": 32845.53,
+      "short_notional": 2982.37,
+      "net_notional": 29863.16,
       "long_count": 1,
       "short_count": 1
     },
     "SNX": {
-      "long_notional": 32372.31,
-      "short_notional": 1909.13,
-      "net_notional": 30463.18,
+      "long_notional": 31495.07,
+      "short_notional": 1923.13,
+      "net_notional": 29571.94,
       "long_count": 1,
       "short_count": 1
     },
     "AERO": {
-      "long_notional": 32745.92,
+      "long_notional": 32406.62,
       "short_notional": 0.0,
-      "net_notional": 32745.92,
+      "net_notional": 32406.62,
       "long_count": 1,
       "short_count": 0
     },
+    "APT": {
+      "long_notional": 31256.23,
+      "short_notional": 121.01,
+      "net_notional": 31135.22,
+      "long_count": 2,
+      "short_count": 1
+    },
     "GRASS": {
       "long_notional": 0.0,
-      "short_notional": 31519.3,
-      "net_notional": -31519.3,
+      "short_notional": 30609.93,
+      "net_notional": -30609.93,
       "long_count": 0,
       "short_count": 3
     },
-    "ZEN": {
-      "long_notional": 0.0,
-      "short_notional": 29902.24,
-      "net_notional": -29902.24,
-      "long_count": 0,
-      "short_count": 1
-    },
     "GALA": {
-      "long_notional": 29846.96,
+      "long_notional": 30134.84,
       "short_notional": 0.0,
-      "net_notional": 29846.96,
+      "net_notional": 30134.84,
       "long_count": 1,
       "short_count": 0
     },
     "REZ": {
-      "long_notional": 28696.22,
+      "long_notional": 29211.94,
       "short_notional": 0.0,
-      "net_notional": 28696.22,
+      "net_notional": 29211.94,
       "long_count": 1,
       "short_count": 0
     },
-    "IOTA": {
+    "ZEN": {
       "long_notional": 0.0,
-      "short_notional": 25764.9,
-      "net_notional": -25764.9,
+      "short_notional": 28890.17,
+      "net_notional": -28890.17,
       "long_count": 0,
       "short_count": 1
     },
     "JTO": {
       "long_notional": 0.0,
-      "short_notional": 24858.75,
-      "net_notional": -24858.75,
+      "short_notional": 25515.43,
+      "net_notional": -25515.43,
+      "long_count": 0,
+      "short_count": 1
+    },
+    "IOTA": {
+      "long_notional": 0.0,
+      "short_notional": 25411.98,
+      "net_notional": -25411.98,
       "long_count": 0,
       "short_count": 1
     },
     "AIXBT": {
       "long_notional": 0.0,
-      "short_notional": 24526.79,
-      "net_notional": -24526.79,
+      "short_notional": 24462.34,
+      "net_notional": -24462.34,
       "long_count": 0,
       "short_count": 2
     },
     "SYRUP": {
       "long_notional": 0.0,
-      "short_notional": 23346.93,
-      "net_notional": -23346.93,
+      "short_notional": 23619.18,
+      "net_notional": -23619.18,
       "long_count": 0,
       "short_count": 2
     },
-    "MINA": {
-      "long_notional": 23023.88,
-      "short_notional": 0.0,
-      "net_notional": 23023.88,
-      "long_count": 1,
-      "short_count": 0
-    },
     "AZTEC": {
       "long_notional": 0.0,
-      "short_notional": 21408.16,
-      "net_notional": -21408.16,
+      "short_notional": 21742.54,
+      "net_notional": -21742.54,
       "long_count": 0,
       "short_count": 1
     },
+    "MINA": {
+      "long_notional": 21156.47,
+      "short_notional": 0.0,
+      "net_notional": 21156.47,
+      "long_count": 1,
+      "short_count": 0
+    },
     "STX": {
-      "long_notional": 3372.9,
-      "short_notional": 17663.9,
-      "net_notional": -14291.0,
+      "long_notional": 3471.23,
+      "short_notional": 17655.84,
+      "net_notional": -14184.61,
       "long_count": 1,
       "short_count": 2
     },
     "ALGO": {
-      "long_notional": 20254.31,
+      "long_notional": 20286.92,
       "short_notional": 0.0,
-      "net_notional": 20254.31,
+      "net_notional": 20286.92,
       "long_count": 1,
       "short_count": 0
     },
     "IO": {
-      "long_notional": 19659.63,
+      "long_notional": 19978.37,
       "short_notional": 0.0,
-      "net_notional": 19659.63,
+      "net_notional": 19978.37,
       "long_count": 1,
       "short_count": 0
-    },
-    "KAS": {
-      "long_notional": 0.0,
-      "short_notional": 16588.1,
-      "net_notional": -16588.1,
-      "long_count": 0,
-      "short_count": 1
     },
     "BOME": {
       "long_notional": 0.0,
@@ -783,422 +776,429 @@
       "short_count": 2
     },
     "LINEA": {
-      "long_notional": 15326.57,
-      "short_notional": 226.97,
-      "net_notional": 15099.59,
+      "long_notional": 14952.82,
+      "short_notional": 224.82,
+      "net_notional": 14728.0,
       "long_count": 1,
       "short_count": 1
     },
     "0G": {
-      "long_notional": 14842.86,
+      "long_notional": 14951.88,
       "short_notional": 0.0,
-      "net_notional": 14842.86,
+      "net_notional": 14951.88,
       "long_count": 2,
       "short_count": 0
     },
     "ENS": {
       "long_notional": 0.0,
-      "short_notional": 14744.2,
-      "net_notional": -14744.2,
+      "short_notional": 14833.86,
+      "net_notional": -14833.86,
+      "long_count": 0,
+      "short_count": 1
+    },
+    "KAS": {
+      "long_notional": 0.0,
+      "short_notional": 14804.83,
+      "net_notional": -14804.83,
       "long_count": 0,
       "short_count": 1
     },
     "CHIP": {
-      "long_notional": 2.86,
-      "short_notional": 14356.96,
-      "net_notional": -14354.1,
+      "long_notional": 2.89,
+      "short_notional": 14517.43,
+      "net_notional": -14514.54,
       "long_count": 1,
       "short_count": 3
     },
     "ZK": {
-      "long_notional": 14279.29,
+      "long_notional": 14365.11,
       "short_notional": 0.0,
-      "net_notional": 14279.29,
+      "net_notional": 14365.11,
       "long_count": 1,
       "short_count": 0
     },
     "DASH": {
-      "long_notional": 13063.75,
+      "long_notional": 12972.98,
       "short_notional": 0.0,
-      "net_notional": 13063.75,
+      "net_notional": 12972.98,
       "long_count": 1,
-      "short_count": 0
-    },
-    "UMA": {
-      "long_notional": 11515.57,
-      "short_notional": 0.0,
-      "net_notional": 11515.57,
-      "long_count": 2,
       "short_count": 0
     },
     "CAKE": {
       "long_notional": 0.0,
-      "short_notional": 11112.75,
-      "net_notional": -11112.75,
+      "short_notional": 11162.11,
+      "net_notional": -11162.11,
       "long_count": 0,
       "short_count": 1
     },
-    "STBL": {
-      "long_notional": 0.0,
-      "short_notional": 10817.47,
-      "net_notional": -10817.47,
-      "long_count": 0,
-      "short_count": 2
+    "UMA": {
+      "long_notional": 11121.78,
+      "short_notional": 0.0,
+      "net_notional": 11121.78,
+      "long_count": 2,
+      "short_count": 0
     },
     "MERL": {
-      "long_notional": 10511.87,
+      "long_notional": 10631.7,
       "short_notional": 0.0,
-      "net_notional": 10511.87,
+      "net_notional": 10631.7,
       "long_count": 1,
       "short_count": 0
     },
     "POLYX": {
-      "long_notional": 9714.14,
+      "long_notional": 9842.74,
       "short_notional": 0.0,
-      "net_notional": 9714.14,
+      "net_notional": 9842.74,
       "long_count": 1,
       "short_count": 0
     },
     "AXS": {
-      "long_notional": 9449.67,
+      "long_notional": 9751.5,
       "short_notional": 0.0,
-      "net_notional": 9449.67,
+      "net_notional": 9751.5,
       "long_count": 1,
       "short_count": 0
     },
     "kLUNC": {
-      "long_notional": 8794.13,
+      "long_notional": 8789.17,
       "short_notional": 0.0,
-      "net_notional": 8794.13,
+      "net_notional": 8789.17,
       "long_count": 1,
       "short_count": 0
     },
     "RENDER": {
-      "long_notional": 8690.32,
+      "long_notional": 8768.62,
       "short_notional": 0.0,
-      "net_notional": 8690.32,
+      "net_notional": 8768.62,
       "long_count": 1,
       "short_count": 0
     },
     "ALT": {
-      "long_notional": 8284.93,
+      "long_notional": 8487.05,
       "short_notional": 0.0,
-      "net_notional": 8284.93,
+      "net_notional": 8487.05,
       "long_count": 1,
       "short_count": 0
     },
     "OP": {
       "long_notional": 0.0,
-      "short_notional": 8120.84,
-      "net_notional": -8120.84,
+      "short_notional": 8170.06,
+      "net_notional": -8170.06,
       "long_count": 0,
       "short_count": 2
     },
     "ICP": {
       "long_notional": 0.0,
-      "short_notional": 8098.45,
-      "net_notional": -8098.45,
+      "short_notional": 8114.43,
+      "net_notional": -8114.43,
       "long_count": 0,
       "short_count": 1
     },
     "SKY": {
       "long_notional": 0.0,
-      "short_notional": 6751.41,
-      "net_notional": -6751.41,
-      "long_count": 0,
-      "short_count": 1
-    },
-    "SAND": {
-      "long_notional": 0.0,
-      "short_notional": 6578.88,
-      "net_notional": -6578.88,
+      "short_notional": 6760.98,
+      "net_notional": -6760.98,
       "long_count": 0,
       "short_count": 1
     },
     "S": {
-      "long_notional": 6578.69,
+      "long_notional": 6634.69,
       "short_notional": 0.0,
-      "net_notional": 6578.69,
+      "net_notional": 6634.69,
       "long_count": 1,
       "short_count": 0
     },
+    "STBL": {
+      "long_notional": 0.0,
+      "short_notional": 6593.65,
+      "net_notional": -6593.65,
+      "long_count": 0,
+      "short_count": 2
+    },
+    "SAND": {
+      "long_notional": 0.0,
+      "short_notional": 6561.93,
+      "net_notional": -6561.93,
+      "long_count": 0,
+      "short_count": 1
+    },
     "GAS": {
-      "long_notional": 5935.87,
+      "long_notional": 5915.33,
       "short_notional": 0.0,
-      "net_notional": 5935.87,
+      "net_notional": 5915.33,
       "long_count": 1,
       "short_count": 0
     },
     "BIGTIME": {
-      "long_notional": 5825.4,
+      "long_notional": 5876.14,
       "short_notional": 0.0,
-      "net_notional": 5825.4,
+      "net_notional": 5876.14,
       "long_count": 1,
       "short_count": 0
     },
     "PROVE": {
-      "long_notional": 4399.81,
+      "long_notional": 4259.26,
       "short_notional": 0.0,
-      "net_notional": 4399.81,
+      "net_notional": 4259.26,
       "long_count": 1,
       "short_count": 0
     },
     "AR": {
       "long_notional": 0.0,
-      "short_notional": 4047.38,
-      "net_notional": -4047.38,
+      "short_notional": 4063.84,
+      "net_notional": -4063.84,
       "long_count": 0,
       "short_count": 1
     },
     "MNT": {
-      "long_notional": 3925.9,
+      "long_notional": 3937.37,
       "short_notional": 0.0,
-      "net_notional": 3925.9,
+      "net_notional": 3937.37,
       "long_count": 1,
       "short_count": 0
     },
     "SKR": {
-      "long_notional": 1074.73,
-      "short_notional": 2493.6,
-      "net_notional": -1418.87,
+      "long_notional": 1083.31,
+      "short_notional": 2513.5,
+      "net_notional": -1430.19,
       "long_count": 1,
       "short_count": 1
     },
     "GOAT": {
-      "long_notional": 2.35,
-      "short_notional": 3333.47,
-      "net_notional": -3331.12,
+      "long_notional": 2.4,
+      "short_notional": 3422.49,
+      "net_notional": -3420.09,
       "long_count": 1,
       "short_count": 2
     },
     "GRIFFAIN": {
-      "long_notional": 2947.61,
+      "long_notional": 2975.04,
       "short_notional": 0.0,
-      "net_notional": 2947.61,
-      "long_count": 1,
-      "short_count": 0
-    },
-    "SUPER": {
-      "long_notional": 2931.56,
-      "short_notional": 0.0,
-      "net_notional": 2931.56,
+      "net_notional": 2975.04,
       "long_count": 1,
       "short_count": 0
     },
     "YGG": {
-      "long_notional": 2774.11,
+      "long_notional": 2787.75,
       "short_notional": 0.0,
-      "net_notional": 2774.11,
+      "net_notional": 2787.75,
+      "long_count": 1,
+      "short_count": 0
+    },
+    "SUPER": {
+      "long_notional": 2752.16,
+      "short_notional": 0.0,
+      "net_notional": 2752.16,
       "long_count": 1,
       "short_count": 0
     },
     "HEMI": {
       "long_notional": 0.0,
-      "short_notional": 2728.8,
-      "net_notional": -2728.8,
+      "short_notional": 2751.02,
+      "net_notional": -2751.02,
       "long_count": 0,
       "short_count": 1
     },
     "NEO": {
-      "long_notional": 1648.42,
+      "long_notional": 1618.76,
       "short_notional": 0.0,
-      "net_notional": 1648.42,
+      "net_notional": 1618.76,
       "long_count": 1,
       "short_count": 0
     },
     "ZETA": {
-      "long_notional": 1364.1,
+      "long_notional": 1483.02,
       "short_notional": 0.0,
-      "net_notional": 1364.1,
+      "net_notional": 1483.02,
       "long_count": 2,
       "short_count": 0
     },
     "XAI": {
-      "long_notional": 1020.38,
+      "long_notional": 1038.77,
       "short_notional": 0.0,
-      "net_notional": 1020.38,
+      "net_notional": 1038.77,
       "long_count": 1,
       "short_count": 0
     },
     "RESOLV": {
       "long_notional": 0.0,
-      "short_notional": 868.78,
-      "net_notional": -868.78,
+      "short_notional": 871.08,
+      "net_notional": -871.08,
       "long_count": 0,
       "short_count": 1
     },
     "BANANA": {
-      "long_notional": 718.27,
+      "long_notional": 832.24,
       "short_notional": 0.0,
-      "net_notional": 718.27,
+      "net_notional": 832.24,
       "long_count": 1,
       "short_count": 0
     },
     "IMX": {
-      "long_notional": 597.44,
+      "long_notional": 596.41,
       "short_notional": 0.0,
-      "net_notional": 597.44,
+      "net_notional": 596.41,
       "long_count": 1,
       "short_count": 0
     },
     "ORDI": {
       "long_notional": 0.0,
-      "short_notional": 529.57,
-      "net_notional": -529.57,
+      "short_notional": 534.91,
+      "net_notional": -534.91,
       "long_count": 0,
       "short_count": 1
     },
     "ANIME": {
-      "long_notional": 372.95,
+      "long_notional": 379.27,
       "short_notional": 0.0,
-      "net_notional": 372.95,
+      "net_notional": 379.27,
       "long_count": 1,
       "short_count": 0
     },
     "BSV": {
-      "long_notional": 353.23,
+      "long_notional": 356.59,
       "short_notional": 0.0,
-      "net_notional": 353.23,
+      "net_notional": 356.59,
       "long_count": 1,
       "short_count": 0
     },
-    "TURBO": {
-      "long_notional": 0.47,
-      "short_notional": 284.78,
-      "net_notional": -284.31,
-      "long_count": 1,
-      "short_count": 1
-    },
     "LAYER": {
       "long_notional": 0.2,
-      "short_notional": 275.31,
-      "net_notional": -275.11,
+      "short_notional": 276.24,
+      "net_notional": -276.03,
       "long_count": 1,
       "short_count": 2
     },
+    "TURBO": {
+      "long_notional": 0.44,
+      "short_notional": 265.83,
+      "net_notional": -265.39,
+      "long_count": 1,
+      "short_count": 1
+    },
     "TRB": {
-      "long_notional": 236.76,
+      "long_notional": 239.33,
       "short_notional": 0.0,
-      "net_notional": 236.76,
+      "net_notional": 239.33,
       "long_count": 1,
       "short_count": 0
     },
     "ZORA": {
-      "long_notional": 218.08,
+      "long_notional": 219.9,
       "short_notional": 0.0,
-      "net_notional": 218.08,
+      "net_notional": 219.9,
       "long_count": 2,
-      "short_count": 0
-    },
-    "DYM": {
-      "long_notional": 171.46,
-      "short_notional": 0.0,
-      "net_notional": 171.46,
-      "long_count": 1,
       "short_count": 0
     },
     "CELO": {
       "long_notional": 0.0,
-      "short_notional": 170.59,
-      "net_notional": -170.59,
+      "short_notional": 172.12,
+      "net_notional": -172.12,
       "long_count": 0,
       "short_count": 1
     },
+    "DYM": {
+      "long_notional": 164.16,
+      "short_notional": 0.0,
+      "net_notional": 164.16,
+      "long_count": 1,
+      "short_count": 0
+    },
     "MANTA": {
       "long_notional": 0.0,
-      "short_notional": 120.0,
-      "net_notional": -120.0,
+      "short_notional": 120.94,
+      "net_notional": -120.94,
       "long_count": 0,
       "short_count": 1
     },
     "NXPC": {
       "long_notional": 0.0,
-      "short_notional": 117.23,
-      "net_notional": -117.23,
+      "short_notional": 119.03,
+      "net_notional": -119.03,
       "long_count": 0,
       "short_count": 1
     },
     "FOGO": {
-      "long_notional": 111.64,
+      "long_notional": 112.76,
       "short_notional": 0.0,
-      "net_notional": 111.64,
+      "net_notional": 112.76,
       "long_count": 1,
       "short_count": 0
     },
     "MOVE": {
-      "long_notional": 29.28,
-      "short_notional": 16.2,
-      "net_notional": 13.08,
+      "long_notional": 29.46,
+      "short_notional": 16.3,
+      "net_notional": 13.16,
       "long_count": 1,
       "short_count": 1
     },
     "SUSHI": {
-      "long_notional": 16.48,
+      "long_notional": 16.6,
       "short_notional": 0.0,
-      "net_notional": 16.48,
+      "net_notional": 16.6,
       "long_count": 1,
       "short_count": 0
     },
     "PURR": {
-      "long_notional": 9.02,
+      "long_notional": 9.14,
       "short_notional": 0.0,
-      "net_notional": 9.02,
+      "net_notional": 9.14,
       "long_count": 1,
       "short_count": 0
     },
     "XTEN": {
-      "long_notional": 6.57,
+      "long_notional": 6.55,
       "short_notional": 0.0,
-      "net_notional": 6.57,
+      "net_notional": 6.55,
       "long_count": 1,
       "short_count": 0
     },
     "ME": {
       "long_notional": 0.06,
-      "short_notional": 5.88,
-      "net_notional": -5.83,
+      "short_notional": 5.99,
+      "net_notional": -5.93,
       "long_count": 1,
       "short_count": 1
     },
     "BLUR": {
-      "long_notional": 5.65,
+      "long_notional": 5.64,
       "short_notional": 0.0,
-      "net_notional": 5.65,
+      "net_notional": 5.64,
       "long_count": 1,
       "short_count": 0
     },
     "USUAL": {
-      "long_notional": 4.5,
+      "long_notional": 4.52,
       "short_notional": 0.71,
-      "net_notional": 3.79,
+      "net_notional": 3.81,
       "long_count": 2,
       "short_count": 1
     },
     "GMT": {
-      "long_notional": 4.47,
+      "long_notional": 4.49,
       "short_notional": 0.0,
-      "net_notional": 4.47,
+      "net_notional": 4.49,
       "long_count": 1,
       "short_count": 0
     },
     "BRETT": {
-      "long_notional": 3.37,
+      "long_notional": 3.44,
       "short_notional": 0.0,
-      "net_notional": 3.37,
+      "net_notional": 3.44,
       "long_count": 1,
       "short_count": 0
     },
     "WCT": {
-      "long_notional": 2.6,
+      "long_notional": 2.66,
       "short_notional": 0.0,
-      "net_notional": 2.6,
+      "net_notional": 2.66,
       "long_count": 1,
       "short_count": 0
     },
     "RSR": {
       "long_notional": 0.0,
-      "short_notional": 2.38,
-      "net_notional": -2.38,
+      "short_notional": 2.41,
+      "net_notional": -2.41,
       "long_count": 0,
       "short_count": 1
     },
@@ -1228,1046 +1228,1038 @@
     {
       "address": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
       "display_name": "BobbyBigSize",
-      "account_value": 22023221.062432,
+      "account_value": 24346820.903004,
       "positions": [
         {
           "coin": "BTC",
           "side": "short",
-          "notional": 126487050.23,
-          "entry_px": 47493.3,
-          "unrealized_pnl": -4290785.484492,
+          "notional": 132148546.43,
+          "entry_px": 47562.4,
+          "unrealized_pnl": -4915691.780589,
           "leverage": 30
         },
         {
           "coin": "HYPE",
           "side": "long",
-          "notional": 15784359.58,
-          "entry_px": 67.5414,
-          "unrealized_pnl": 539360.366637,
+          "notional": 16817788.93,
+          "entry_px": 67.7138,
+          "unrealized_pnl": 559945.755391,
           "leverage": 5
         },
         {
           "coin": "SOL",
           "side": "short",
-          "notional": 12325520.77,
-          "entry_px": 60.12,
-          "unrealized_pnl": 189013.412259,
+          "notional": 12814887.55,
+          "entry_px": 60.0982,
+          "unrealized_pnl": 34904.283233,
           "leverage": 20
         },
         {
           "coin": "XRP",
           "side": "long",
-          "notional": 4780049.38,
+          "notional": 4793351.19,
           "entry_px": 0.768528,
-          "unrealized_pnl": -201038.167486,
+          "unrealized_pnl": -183109.047636,
           "leverage": 20
         },
         {
           "coin": "XMR",
           "side": "long",
-          "notional": 3239755.99,
+          "notional": 3257540.19,
           "entry_px": 364.965,
-          "unrealized_pnl": 248691.594312,
+          "unrealized_pnl": 266475.790252,
           "leverage": 5
         },
         {
           "coin": "WLD",
           "side": "short",
-          "notional": 1343208.88,
+          "notional": 1347077.05,
           "entry_px": 0.29266,
-          "unrealized_pnl": 398436.717525,
+          "unrealized_pnl": 394568.542565,
           "leverage": 10
         },
         {
           "coin": "LIT",
           "side": "long",
-          "notional": 1264881.01,
+          "notional": 1293870.65,
           "entry_px": 2.490742,
-          "unrealized_pnl": -69790.882203,
+          "unrealized_pnl": -40801.234903,
           "leverage": 5
         },
         {
           "coin": "NEAR",
           "side": "short",
-          "notional": 631014.24,
+          "notional": 626270.34,
           "entry_px": 2.35238,
-          "unrealized_pnl": -43673.50134,
-          "leverage": 10
-        },
-        {
-          "coin": "DOGE",
-          "side": "short",
-          "notional": 525278.2,
-          "entry_px": 0.048665,
-          "unrealized_pnl": 30360.500927,
+          "unrealized_pnl": -38929.59654,
           "leverage": 10
         },
         {
           "coin": "ZEC",
           "side": "short",
-          "notional": 516029.36,
-          "entry_px": 1020.6321,
-          "unrealized_pnl": -5733.704223,
+          "notional": 622343.3,
+          "entry_px": 1027.0464,
+          "unrealized_pnl": 6024.261837,
           "leverage": 5
+        },
+        {
+          "coin": "DOGE",
+          "side": "short",
+          "notional": 526150.69,
+          "entry_px": 0.048665,
+          "unrealized_pnl": 28722.406225,
+          "leverage": 10
         },
         {
           "coin": "ASTER",
           "side": "short",
-          "notional": 326075.75,
+          "notional": 326656.98,
           "entry_px": 0.77843,
-          "unrealized_pnl": 320271.974862,
+          "unrealized_pnl": 319690.749462,
           "leverage": 5
         },
         {
           "coin": "PUMP",
           "side": "short",
-          "notional": 323586.46,
+          "notional": 325799.78,
           "entry_px": 0.004609,
-          "unrealized_pnl": 84534.050885,
+          "unrealized_pnl": 82320.737185,
           "leverage": 10
         },
         {
           "coin": "kPEPE",
           "side": "short",
-          "notional": 264856.42,
+          "notional": 264714.36,
           "entry_px": 0.004143,
-          "unrealized_pnl": 29457.058122,
+          "unrealized_pnl": 29599.11037,
           "leverage": 10
         },
         {
           "coin": "BNB",
           "side": "short",
-          "notional": 216799.81,
+          "notional": 217908.33,
           "entry_px": 758.429,
-          "unrealized_pnl": 139442.92811,
+          "unrealized_pnl": 138334.41015,
           "leverage": 10
         },
         {
           "coin": "AVAX",
           "side": "long",
-          "notional": 144668.48,
+          "notional": 145347.25,
           "entry_px": 8.3205,
-          "unrealized_pnl": -74238.445626,
+          "unrealized_pnl": -73559.670846,
           "leverage": 10
         },
         {
           "coin": "XPL",
           "side": "short",
-          "notional": 120940.49,
+          "notional": 121502.02,
           "entry_px": 0.084205,
-          "unrealized_pnl": 305038.085593,
+          "unrealized_pnl": 304476.559903,
           "leverage": 5
         },
         {
           "coin": "MON",
           "side": "short",
-          "notional": 111788.13,
+          "notional": 113856.81,
           "entry_px": 0.02721,
-          "unrealized_pnl": 246743.57796,
+          "unrealized_pnl": 244674.891481,
           "leverage": 5
         },
         {
           "coin": "INJ",
           "side": "short",
-          "notional": 71134.27,
+          "notional": 71110.5,
           "entry_px": 6.18932,
-          "unrealized_pnl": 16936.741569,
+          "unrealized_pnl": 16960.504834,
           "leverage": 5
         },
         {
           "coin": "ZRO",
           "side": "short",
-          "notional": 51100.55,
+          "notional": 50717.47,
           "entry_px": 1.1688,
-          "unrealized_pnl": 53759.799354,
+          "unrealized_pnl": 54142.887528,
           "leverage": 5
         },
         {
           "coin": "UNI",
           "side": "short",
-          "notional": 50043.1,
+          "notional": 50140.5,
           "entry_px": 4.63034,
-          "unrealized_pnl": -1702.32043,
-          "leverage": 10
-        },
-        {
-          "coin": "ONDO",
-          "side": "short",
-          "notional": 32463.65,
-          "entry_px": 0.537361,
-          "unrealized_pnl": 97150.085098,
+          "unrealized_pnl": -1799.72563,
           "leverage": 10
         },
         {
           "coin": "ETH",
           "side": "long",
-          "notional": 28755.53,
-          "entry_px": 1628.65,
-          "unrealized_pnl": -890.469841,
+          "notional": 36289.85,
+          "entry_px": 1611.92,
+          "unrealized_pnl": -217.916057,
           "leverage": 25
+        },
+        {
+          "coin": "ONDO",
+          "side": "short",
+          "notional": 32441.94,
+          "entry_px": 0.537361,
+          "unrealized_pnl": 97171.793458,
+          "leverage": 10
         },
         {
           "coin": "GRAM",
           "side": "short",
-          "notional": 24991.72,
+          "notional": 25251.34,
           "entry_px": 1.295044,
-          "unrealized_pnl": 22364.163222,
+          "unrealized_pnl": 22104.537522,
           "leverage": 5
         },
         {
           "coin": "LTC",
           "side": "short",
-          "notional": 4129.15,
+          "notional": 4148.86,
           "entry_px": 56.9012,
-          "unrealized_pnl": 1766.958754,
+          "unrealized_pnl": 1747.25023,
           "leverage": 10
         },
         {
           "coin": "FARTCOIN",
           "side": "short",
-          "notional": 3849.77,
+          "notional": 3871.04,
           "entry_px": 0.08923,
-          "unrealized_pnl": 1903.614292,
+          "unrealized_pnl": 1882.33774,
           "leverage": 5
         },
         {
           "coin": "GOAT",
           "side": "short",
-          "notional": 3289.97,
+          "notional": 3362.72,
           "entry_px": 0.478596,
-          "unrealized_pnl": 153555.151627,
+          "unrealized_pnl": 153482.398009,
           "leverage": 3
         },
         {
           "coin": "ADA",
           "side": "short",
-          "notional": 3232.32,
+          "notional": 3265.8,
           "entry_px": 0.549523,
-          "unrealized_pnl": 11153.660334,
+          "unrealized_pnl": 11120.177393,
           "leverage": 10
         },
         {
           "coin": "PONS",
           "side": "long",
-          "notional": 1564.06,
+          "notional": 1615.02,
           "entry_px": 0.587417,
-          "unrealized_pnl": -6963.48159,
+          "unrealized_pnl": -6912.52692,
           "leverage": 3
         },
         {
           "coin": "PENGU",
           "side": "long",
-          "notional": 457.75,
+          "notional": 455.17,
           "entry_px": 0.028211,
-          "unrealized_pnl": -3181.946271,
+          "unrealized_pnl": -3184.526611,
           "leverage": 5
         },
         {
           "coin": "TAO",
           "side": "long",
-          "notional": 343.65,
+          "notional": 343.46,
           "entry_px": 310.142,
-          "unrealized_pnl": -335.55672,
+          "unrealized_pnl": -335.75382,
           "leverage": 5
         },
         {
           "coin": "LINEA",
           "side": "short",
-          "notional": 226.97,
+          "notional": 224.82,
           "entry_px": 0.027679,
-          "unrealized_pnl": 3278.919039,
+          "unrealized_pnl": 3281.072259,
           "leverage": 3
         },
         {
           "coin": "ENA",
           "side": "short",
-          "notional": 221.03,
+          "notional": 222.03,
           "entry_px": 0.15785,
-          "unrealized_pnl": 64.682093,
+          "unrealized_pnl": 63.677543,
           "leverage": 10
         },
         {
           "coin": "WIF",
           "side": "short",
-          "notional": 141.12,
+          "notional": 141.2,
           "entry_px": 0.784313,
-          "unrealized_pnl": 820.453668,
+          "unrealized_pnl": 820.3703,
           "leverage": 5
         },
         {
           "coin": "POPCAT",
           "side": "short",
-          "notional": 121.79,
+          "notional": 121.19,
           "entry_px": 0.215958,
-          "unrealized_pnl": 887.599883,
+          "unrealized_pnl": 888.198155,
           "leverage": 3
         },
         {
           "coin": "VVV",
           "side": "long",
-          "notional": 76.2,
+          "notional": 76.85,
           "entry_px": 30.831,
-          "unrealized_pnl": 8.3754,
+          "unrealized_pnl": 9.02,
           "leverage": 3
         }
       ],
-      "total_notional": 168682005.78
+      "total_notional": 176047411.61
     },
     {
       "address": "0xdf954bbe619273a56e0cfa90dad8382195dc7d72",
       "display_name": null,
-      "account_value": 16479940.573975,
+      "account_value": 16633727.764884,
       "positions": [
         {
           "coin": "BTC",
           "side": "short",
-          "notional": 70992819.82,
+          "notional": 71354239.81,
           "entry_px": 52762.8,
-          "unrealized_pnl": 5218391.920905,
+          "unrealized_pnl": 4857289.391755,
           "leverage": 40
         },
         {
           "coin": "ETH",
           "side": "short",
-          "notional": 61901133.34,
-          "entry_px": 1729.33,
-          "unrealized_pnl": 5880711.593555,
+          "notional": 62829896.33,
+          "entry_px": 1729.27,
+          "unrealized_pnl": 4979075.612165,
           "leverage": 25
         },
         {
           "coin": "HYPE",
           "side": "short",
-          "notional": 5233054.42,
+          "notional": 5243084.59,
           "entry_px": 67.9353,
-          "unrealized_pnl": -147956.822492,
+          "unrealized_pnl": -157986.993172,
           "leverage": 10
         },
         {
           "coin": "NEAR",
           "side": "short",
-          "notional": 1760168.84,
+          "notional": 1747489.22,
           "entry_px": 3.08176,
-          "unrealized_pnl": 386846.980696,
+          "unrealized_pnl": 399526.605836,
           "leverage": 10
         },
         {
           "coin": "ZEC",
           "side": "short",
-          "notional": 1126023.17,
-          "entry_px": 896.548,
-          "unrealized_pnl": -147315.483626,
-          "leverage": 10
-        },
-        {
-          "coin": "ENA",
-          "side": "short",
-          "notional": 842616.25,
-          "entry_px": 0.116677,
-          "unrealized_pnl": -37222.905375,
+          "notional": 1110619.65,
+          "entry_px": 896.5743,
+          "unrealized_pnl": -131703.869874,
           "leverage": 10
         },
         {
           "coin": "CC",
           "side": "short",
-          "notional": 839799.07,
+          "notional": 876410.44,
           "entry_px": 0.090271,
-          "unrealized_pnl": -73364.888653,
+          "unrealized_pnl": -120209.219288,
           "leverage": 3
+        },
+        {
+          "coin": "ENA",
+          "side": "short",
+          "notional": 846757.89,
+          "entry_px": 0.116677,
+          "unrealized_pnl": -41364.543375,
+          "leverage": 10
         },
         {
           "coin": "ADA",
           "side": "long",
-          "notional": 738346.92,
+          "notional": 746116.16,
           "entry_px": 0.130247,
-          "unrealized_pnl": -40654.944115,
+          "unrealized_pnl": -32885.704354,
           "leverage": 10
         },
         {
           "coin": "WLFI",
           "side": "long",
-          "notional": 674981.17,
+          "notional": 687705.06,
           "entry_px": 0.006615,
-          "unrealized_pnl": -41299.288353,
+          "unrealized_pnl": -28182.652546,
           "leverage": 5
         },
         {
           "coin": "MON",
           "side": "short",
-          "notional": 664792.73,
+          "notional": 677414.38,
           "entry_px": 0.00968,
-          "unrealized_pnl": 94115.637376,
+          "unrealized_pnl": 81493.982967,
           "leverage": 5
         },
         {
           "coin": "PUMP",
           "side": "short",
-          "notional": 493326.32,
+          "notional": 496972.58,
           "entry_px": 0.003083,
-          "unrealized_pnl": -76860.410422,
+          "unrealized_pnl": -80506.676668,
           "leverage": 10
         },
         {
           "coin": "UNI",
           "side": "short",
-          "notional": 450763.5,
+          "notional": 451885.98,
           "entry_px": 5.10708,
-          "unrealized_pnl": 29759.054875,
+          "unrealized_pnl": 28636.568333,
           "leverage": 10
         },
         {
           "coin": "ETHFI",
           "side": "short",
-          "notional": 426750.96,
+          "notional": 427015.88,
           "entry_px": 0.42662,
-          "unrealized_pnl": 138348.554772,
+          "unrealized_pnl": 138083.640152,
           "leverage": 5
         },
         {
           "coin": "TRUMP",
           "side": "long",
-          "notional": 398717.09,
+          "notional": 404133.07,
           "entry_px": 0.76389,
-          "unrealized_pnl": -18766.727542,
+          "unrealized_pnl": -13350.74209,
           "leverage": 10
         },
         {
           "coin": "CASHCAT",
           "side": "short",
-          "notional": 297646.22,
+          "notional": 300673.27,
           "entry_px": 0.051443,
-          "unrealized_pnl": 41616.233149,
+          "unrealized_pnl": 38589.188278,
           "leverage": 3
         },
         {
           "coin": "POL",
           "side": "short",
-          "notional": 290095.53,
-          "entry_px": 0.072102,
-          "unrealized_pnl": 88317.07602,
+          "notional": 289280.78,
+          "entry_px": 0.072101,
+          "unrealized_pnl": 89156.779229,
           "leverage": 5
         },
         {
           "coin": "STRK",
           "side": "short",
-          "notional": 278985.5,
+          "notional": 287022.78,
           "entry_px": 0.05117,
-          "unrealized_pnl": -90178.268921,
+          "unrealized_pnl": -98413.050494,
           "leverage": 5
         },
         {
           "coin": "LDO",
           "side": "short",
-          "notional": 266497.53,
+          "notional": 266024.91,
           "entry_px": 0.2291,
-          "unrealized_pnl": 18213.178312,
+          "unrealized_pnl": 18632.188038,
           "leverage": 5
         },
         {
           "coin": "HBAR",
           "side": "short",
-          "notional": 218707.49,
+          "notional": 219200.09,
           "entry_px": 0.051114,
-          "unrealized_pnl": 40865.536369,
+          "unrealized_pnl": 40372.940493,
           "leverage": 5
         },
         {
           "coin": "FIL",
           "side": "long",
-          "notional": 203665.45,
+          "notional": 205649.46,
           "entry_px": 0.42782,
-          "unrealized_pnl": 10313.715104,
+          "unrealized_pnl": 12297.718973,
           "leverage": 5
         },
         {
           "coin": "PENGU",
           "side": "long",
-          "notional": 183758.23,
+          "notional": 182773.9,
           "entry_px": 0.00328,
-          "unrealized_pnl": 13810.527355,
+          "unrealized_pnl": 12826.200796,
           "leverage": 5
         },
         {
           "coin": "RUNE",
           "side": "long",
-          "notional": 178797.07,
-          "entry_px": 0.49972,
-          "unrealized_pnl": -13191.956057,
+          "notional": 178532.47,
+          "entry_px": 0.49971,
+          "unrealized_pnl": -13545.769071,
           "leverage": 5
         },
         {
           "coin": "LIT",
           "side": "long",
-          "notional": 168765.96,
+          "notional": 172506.27,
           "entry_px": 2.214458,
-          "unrealized_pnl": 10407.816376,
+          "unrealized_pnl": 14298.707359,
           "leverage": 5
         },
         {
           "coin": "AAVE",
           "side": "long",
-          "notional": 167004.21,
+          "notional": 169723.95,
           "entry_px": 93.3842,
-          "unrealized_pnl": -308.684484,
+          "unrealized_pnl": 2411.055396,
           "leverage": 10
         },
         {
           "coin": "DOT",
           "side": "long",
-          "notional": 166776.27,
+          "notional": 166549.89,
           "entry_px": 0.55871,
-          "unrealized_pnl": -11365.392444,
+          "unrealized_pnl": -11591.769696,
           "leverage": 10
         },
         {
           "coin": "USELESS",
           "side": "short",
-          "notional": 163348.31,
+          "notional": 160404.99,
           "entry_px": 0.107726,
-          "unrealized_pnl": 13886.147313,
+          "unrealized_pnl": 16829.463783,
           "leverage": 3
         },
         {
           "coin": "LTC",
           "side": "short",
-          "notional": 159060.85,
+          "notional": 159832.08,
           "entry_px": 43.328,
-          "unrealized_pnl": 13900.142938,
+          "unrealized_pnl": 13128.90979,
           "leverage": 10
         },
         {
           "coin": "VVV",
           "side": "short",
-          "notional": 148077.07,
+          "notional": 149368.45,
           "entry_px": 21.4232,
-          "unrealized_pnl": -56469.032791,
+          "unrealized_pnl": -57760.414991,
           "leverage": 3
         },
         {
           "coin": "SOL",
           "side": "short",
-          "notional": 144200.32,
+          "notional": 146020.24,
           "entry_px": 77.9686,
-          "unrealized_pnl": 45755.371798,
+          "unrealized_pnl": 43935.448228,
           "leverage": 20
         },
         {
           "coin": "XPL",
           "side": "short",
-          "notional": 139609.85,
+          "notional": 140310.87,
           "entry_px": 0.031961,
-          "unrealized_pnl": 47108.572974,
+          "unrealized_pnl": 46407.544374,
           "leverage": 5
         },
         {
           "coin": "PENDLE",
           "side": "short",
-          "notional": 132730.55,
-          "entry_px": 1.101502,
-          "unrealized_pnl": 16917.411999,
+          "notional": 133820.94,
+          "entry_px": 1.101488,
+          "unrealized_pnl": 15842.689459,
           "leverage": 5
         },
         {
           "coin": "COMP",
           "side": "short",
-          "notional": 124608.3,
+          "notional": 125431.16,
           "entry_px": 11.5236,
-          "unrealized_pnl": 16919.995819,
+          "unrealized_pnl": 16097.133979,
           "leverage": 5
         },
         {
           "coin": "ARB",
           "side": "short",
-          "notional": 119693.01,
+          "notional": 120379.22,
           "entry_px": 0.10232,
-          "unrealized_pnl": 10331.647038,
+          "unrealized_pnl": 9645.435936,
           "leverage": 10
         },
         {
           "coin": "PAXG",
           "side": "short",
-          "notional": 114999.09,
+          "notional": 114969.65,
           "entry_px": 4049.762,
-          "unrealized_pnl": 15860.900395,
+          "unrealized_pnl": 15890.337538,
           "leverage": 10
         },
         {
           "coin": "INJ",
           "side": "short",
-          "notional": 106326.44,
+          "notional": 106333.68,
           "entry_px": 4.91332,
-          "unrealized_pnl": -1781.638837,
+          "unrealized_pnl": -1788.873289,
           "leverage": 5
         },
         {
           "coin": "MEGA",
           "side": "short",
-          "notional": 98811.75,
+          "notional": 98383.47,
           "entry_px": 0.043374,
-          "unrealized_pnl": 17291.297222,
+          "unrealized_pnl": 17719.575142,
           "leverage": 3
         },
         {
           "coin": "W",
           "side": "long",
-          "notional": 91809.15,
+          "notional": 93304.41,
           "entry_px": 0.00621,
-          "unrealized_pnl": -1146.576109,
+          "unrealized_pnl": 348.686861,
+          "leverage": 5
+        },
+        {
+          "coin": "AVNT",
+          "side": "long",
+          "notional": 86804.78,
+          "entry_px": 0.049618,
+          "unrealized_pnl": -14605.104377,
           "leverage": 5
         },
         {
           "coin": "ZRO",
           "side": "short",
-          "notional": 86200.94,
+          "notional": 85349.77,
           "entry_px": 1.0457,
-          "unrealized_pnl": 72112.390258,
+          "unrealized_pnl": 72528.866765,
           "leverage": 5
         },
         {
           "coin": "LINK",
           "side": "short",
-          "notional": 84056.96,
+          "notional": 84609.57,
           "entry_px": 7.85552,
-          "unrealized_pnl": 5448.913809,
+          "unrealized_pnl": 4896.304809,
           "leverage": 10
         },
         {
           "coin": "BIO",
           "side": "short",
-          "notional": 83189.95,
-          "entry_px": 0.013865,
-          "unrealized_pnl": 4224.707452,
+          "notional": 84476.98,
+          "entry_px": 0.013864,
+          "unrealized_pnl": 3037.581547,
           "leverage": 3
-        },
-        {
-          "coin": "AVNT",
-          "side": "long",
-          "notional": 82581.92,
-          "entry_px": 0.049624,
-          "unrealized_pnl": -19670.886523,
-          "leverage": 5
         },
         {
           "coin": "SAGA",
           "side": "short",
-          "notional": 82426.22,
+          "notional": 82950.27,
           "entry_px": 0.01601,
-          "unrealized_pnl": 37505.453437,
+          "unrealized_pnl": 36981.399375,
           "leverage": 3
         },
         {
           "coin": "SPX",
           "side": "long",
-          "notional": 79027.15,
+          "notional": 78980.27,
           "entry_px": 0.24403,
-          "unrealized_pnl": 7527.039573,
+          "unrealized_pnl": 7480.160053,
           "leverage": 5
         },
         {
           "coin": "STABLE",
           "side": "long",
-          "notional": 76128.46,
+          "notional": 75905.86,
           "entry_px": 0.012376,
-          "unrealized_pnl": -2582.27073,
+          "unrealized_pnl": -2804.86856,
           "leverage": 3
         },
         {
           "coin": "DYDX",
           "side": "short",
-          "notional": 72207.85,
+          "notional": 73539.06,
           "entry_px": 0.06198,
-          "unrealized_pnl": 11134.731753,
+          "unrealized_pnl": 9803.52558,
           "leverage": 5
         },
         {
           "coin": "CFX",
           "side": "long",
-          "notional": 70335.1,
+          "notional": 70769.05,
           "entry_px": 0.028918,
-          "unrealized_pnl": -898.603682,
+          "unrealized_pnl": -171.24227,
           "leverage": 5
         },
         {
           "coin": "VIRTUAL",
           "side": "long",
-          "notional": 67225.13,
+          "notional": 67505.08,
           "entry_px": 0.26976,
-          "unrealized_pnl": 3223.334647,
+          "unrealized_pnl": 3503.291063,
           "leverage": 5
         },
         {
           "coin": "BABY",
           "side": "long",
-          "notional": 63600.86,
+          "notional": 65347.18,
           "entry_px": 0.004754,
-          "unrealized_pnl": 226.050104,
+          "unrealized_pnl": 1972.374162,
           "leverage": 3
         },
         {
           "coin": "ONDO",
           "side": "long",
-          "notional": 63387.03,
+          "notional": 63377.61,
           "entry_px": 0.153221,
-          "unrealized_pnl": -8812.451274,
+          "unrealized_pnl": -8821.875454,
           "leverage": 10
         },
         {
           "coin": "BCH",
           "side": "long",
-          "notional": 63139.23,
+          "notional": 63125.49,
           "entry_px": 184.508,
-          "unrealized_pnl": -236.498542,
+          "unrealized_pnl": -250.237902,
           "leverage": 10
         },
         {
           "coin": "GMX",
           "side": "short",
-          "notional": 61550.84,
+          "notional": 62165.93,
           "entry_px": 7.08,
-          "unrealized_pnl": 3446.661118,
+          "unrealized_pnl": 2831.574988,
           "leverage": 3
         },
         {
           "coin": "XRP",
           "side": "long",
-          "notional": 60819.88,
+          "notional": 61063.22,
           "entry_px": 0.788145,
-          "unrealized_pnl": -4194.239258,
+          "unrealized_pnl": -3950.893758,
           "leverage": 20
         },
         {
           "coin": "NIL",
           "side": "short",
-          "notional": 57657.05,
+          "notional": 57518.97,
           "entry_px": 0.040526,
-          "unrealized_pnl": 8956.751505,
+          "unrealized_pnl": 9094.824657,
           "leverage": 3
         },
         {
           "coin": "APE",
           "side": "short",
-          "notional": 52649.67,
+          "notional": 53114.17,
           "entry_px": 0.04839,
-          "unrealized_pnl": 1506.423591,
-          "leverage": 5
-        },
-        {
-          "coin": "XMR",
-          "side": "short",
-          "notional": 50753.16,
-          "entry_px": 360.974,
-          "unrealized_pnl": -4409.399857,
+          "unrealized_pnl": 1091.802693,
           "leverage": 5
         },
         {
           "coin": "PONS",
           "side": "short",
-          "notional": 49626.28,
+          "notional": 51252.54,
           "entry_px": 0.237714,
-          "unrealized_pnl": 59887.909801,
+          "unrealized_pnl": 58261.649391,
           "leverage": 3
+        },
+        {
+          "coin": "XMR",
+          "side": "short",
+          "notional": 51080.55,
+          "entry_px": 361.008,
+          "unrealized_pnl": -4686.939517,
+          "leverage": 5
         },
         {
           "coin": "BERA",
           "side": "long",
-          "notional": 48941.26,
+          "notional": 49694.96,
           "entry_px": 0.07092,
-          "unrealized_pnl": -2632.912205,
+          "unrealized_pnl": -1748.546394,
           "leverage": 5
         },
         {
           "coin": "KAITO",
           "side": "long",
-          "notional": 48419.2,
+          "notional": 48570.76,
           "entry_px": 0.111169,
-          "unrealized_pnl": -2864.395986,
+          "unrealized_pnl": -2181.895545,
           "leverage": 5
         },
         {
           "coin": "ETC",
           "side": "short",
-          "notional": 46214.39,
+          "notional": 46355.18,
           "entry_px": 4.855,
-          "unrealized_pnl": 2262.80047,
+          "unrealized_pnl": 2122.012534,
           "leverage": 5
         },
         {
           "coin": "MEME",
           "side": "long",
-          "notional": 45137.51,
+          "notional": 45020.87,
           "entry_px": 0.000358,
-          "unrealized_pnl": 3365.611258,
+          "unrealized_pnl": 3248.976876,
           "leverage": 3
-        },
-        {
-          "coin": "ASTER",
-          "side": "long",
-          "notional": 43543.04,
-          "entry_px": 0.412029,
-          "unrealized_pnl": -2144.446328,
-          "leverage": 5
         },
         {
           "coin": "FET",
           "side": "long",
-          "notional": 43443.77,
-          "entry_px": 0.081967,
-          "unrealized_pnl": -6728.053249,
+          "notional": 43893.1,
+          "entry_px": 0.081845,
+          "unrealized_pnl": -6769.484993,
+          "leverage": 5
+        },
+        {
+          "coin": "ASTER",
+          "side": "long",
+          "notional": 43622.87,
+          "entry_px": 0.412029,
+          "unrealized_pnl": -2064.609848,
           "leverage": 5
         },
         {
           "coin": "JUP",
           "side": "short",
-          "notional": 41891.85,
+          "notional": 42873.83,
           "entry_px": 0.195123,
-          "unrealized_pnl": 2054.940737,
+          "unrealized_pnl": 1072.959737,
           "leverage": 10
         },
         {
           "coin": "INIT",
           "side": "long",
-          "notional": 38273.01,
-          "entry_px": 0.193931,
-          "unrealized_pnl": 178.425056,
+          "notional": 39292.31,
+          "entry_px": 0.193981,
+          "unrealized_pnl": 1197.674737,
           "leverage": 3
-        },
-        {
-          "coin": "TAO",
-          "side": "short",
-          "notional": 37299.26,
-          "entry_px": 176.886,
-          "unrealized_pnl": 4745.888552,
-          "leverage": 5
-        },
-        {
-          "coin": "FARTCOIN",
-          "side": "short",
-          "notional": 37120.61,
-          "entry_px": 0.06813,
-          "unrealized_pnl": 5273.578545,
-          "leverage": 5
         },
         {
           "coin": "2Z",
           "side": "short",
-          "notional": 37002.74,
+          "notional": 38346.85,
           "entry_px": 0.012661,
-          "unrealized_pnl": 125.397554,
+          "unrealized_pnl": -1268.669602,
           "leverage": 3
+        },
+        {
+          "coin": "FARTCOIN",
+          "side": "short",
+          "notional": 37357.05,
+          "entry_px": 0.06813,
+          "unrealized_pnl": 5037.141519,
+          "leverage": 5
+        },
+        {
+          "coin": "TAO",
+          "side": "short",
+          "notional": 37246.65,
+          "entry_px": 176.886,
+          "unrealized_pnl": 4763.290005,
+          "leverage": 5
         },
         {
           "coin": "EIGEN",
           "side": "long",
-          "notional": 35093.6,
+          "notional": 34887.17,
           "entry_px": 0.0666,
-          "unrealized_pnl": 680.521046,
+          "unrealized_pnl": 474.088098,
           "leverage": 5
         },
         {
           "coin": "CRV",
           "side": "long",
-          "notional": 34362.42,
+          "notional": 34598.29,
           "entry_px": 0.12837,
-          "unrealized_pnl": -845.032922,
+          "unrealized_pnl": -609.166656,
           "leverage": 10
-        },
-        {
-          "coin": "AERO",
-          "side": "long",
-          "notional": 32745.92,
-          "entry_px": 0.385235,
-          "unrealized_pnl": 1173.194849,
-          "leverage": 3
         },
         {
           "coin": "NOT",
           "side": "long",
-          "notional": 32035.96,
+          "notional": 32845.53,
           "entry_px": 0.000279,
-          "unrealized_pnl": -282.419802,
+          "unrealized_pnl": 527.153095,
+          "leverage": 3
+        },
+        {
+          "coin": "AERO",
+          "side": "long",
+          "notional": 32406.62,
+          "entry_px": 0.385235,
+          "unrealized_pnl": 833.892869,
           "leverage": 3
         },
         {
           "coin": "MELANIA",
           "side": "long",
-          "notional": 31224.62,
+          "notional": 31490.87,
           "entry_px": 0.04626,
-          "unrealized_pnl": -2993.024493,
+          "unrealized_pnl": -2726.779473,
+          "leverage": 3
+        },
+        {
+          "coin": "GALA",
+          "side": "long",
+          "notional": 30134.84,
+          "entry_px": 0.000908,
+          "unrealized_pnl": -4267.470289,
           "leverage": 3
         },
         {
           "coin": "MET",
           "side": "long",
-          "notional": 30641.99,
+          "notional": 29960.82,
           "entry_px": 0.180594,
-          "unrealized_pnl": -1561.138541,
-          "leverage": 3
-        },
-        {
-          "coin": "ZEN",
-          "side": "short",
-          "notional": 29902.24,
-          "entry_px": 3.7578,
-          "unrealized_pnl": -1002.458484,
-          "leverage": 5
-        },
-        {
-          "coin": "GALA",
-          "side": "long",
-          "notional": 29846.96,
-          "entry_px": 0.000908,
-          "unrealized_pnl": -4572.629478,
+          "unrealized_pnl": -2242.309481,
           "leverage": 3
         },
         {
           "coin": "REZ",
           "side": "long",
-          "notional": 28696.22,
+          "notional": 29211.94,
           "entry_px": 0.002415,
-          "unrealized_pnl": -959.621683,
+          "unrealized_pnl": -443.900197,
           "leverage": 3
+        },
+        {
+          "coin": "ZEN",
+          "side": "short",
+          "notional": 28890.17,
+          "entry_px": 3.7578,
+          "unrealized_pnl": 9.612632,
+          "leverage": 5
         },
         {
           "coin": "WLD",
           "side": "short",
-          "notional": 27979.41,
+          "notional": 28078.65,
           "entry_px": 0.21322,
-          "unrealized_pnl": -1530.672964,
+          "unrealized_pnl": -1629.908324,
           "leverage": 10
         },
         {
           "coin": "ATOM",
           "side": "long",
-          "notional": 27640.69,
+          "notional": 27649.41,
           "entry_px": 0.9338,
-          "unrealized_pnl": 512.098432,
+          "unrealized_pnl": 520.813312,
           "leverage": 5
         },
         {
           "coin": "kPEPE",
           "side": "short",
-          "notional": 27518.74,
+          "notional": 27503.98,
           "entry_px": 0.003736,
-          "unrealized_pnl": 53.737194,
+          "unrealized_pnl": 68.496508,
           "leverage": 10
         },
         {
           "coin": "MORPHO",
           "side": "short",
-          "notional": 26971.94,
-          "entry_px": 1.65199,
-          "unrealized_pnl": 3122.236098,
+          "notional": 26878.07,
+          "entry_px": 1.65134,
+          "unrealized_pnl": 3315.871568,
+          "leverage": 5
+        },
+        {
+          "coin": "JTO",
+          "side": "short",
+          "notional": 25515.43,
+          "entry_px": 0.348147,
+          "unrealized_pnl": 26045.627654,
           "leverage": 5
         },
         {
           "coin": "IOTA",
           "side": "short",
-          "notional": 25764.9,
+          "notional": 25411.98,
           "entry_px": 0.024661,
-          "unrealized_pnl": 3468.129838,
+          "unrealized_pnl": 2595.951944,
           "leverage": 3
-        },
-        {
-          "coin": "JTO",
-          "side": "short",
-          "notional": 24858.75,
-          "entry_px": 0.348147,
-          "unrealized_pnl": 26702.307488,
-          "leverage": 5
         },
         {
           "coin": "SEI",
           "side": "long",
-          "notional": 24015.42,
+          "notional": 24234.57,
           "entry_px": 0.029057,
-          "unrealized_pnl": 254.001034,
+          "unrealized_pnl": 473.155622,
           "leverage": 5
         },
         {
-          "coin": "MINA",
-          "side": "long",
-          "notional": 23023.88,
-          "entry_px": 0.042256,
-          "unrealized_pnl": -243.026604,
+          "coin": "AZTEC",
+          "side": "short",
+          "notional": 21742.54,
+          "entry_px": 0.007767,
+          "unrealized_pnl": -1762.03039,
           "leverage": 3
         },
         {
           "coin": "SYRUP",
           "side": "short",
-          "notional": 21415.02,
+          "notional": 21664.77,
           "entry_px": 0.103939,
-          "unrealized_pnl": 13150.31406,
+          "unrealized_pnl": 12900.567508,
           "leverage": 3
         },
         {
-          "coin": "AZTEC",
-          "side": "short",
-          "notional": 21408.16,
-          "entry_px": 0.007767,
-          "unrealized_pnl": -1427.64842,
+          "coin": "MINA",
+          "side": "long",
+          "notional": 21156.47,
+          "entry_px": 0.042257,
+          "unrealized_pnl": -951.682172,
           "leverage": 3
         },
         {
           "coin": "ALGO",
           "side": "long",
-          "notional": 20254.31,
+          "notional": 20286.92,
           "entry_px": 0.104014,
-          "unrealized_pnl": 1415.587641,
+          "unrealized_pnl": 1448.188701,
           "leverage": 5
         },
         {
           "coin": "PYTH",
           "side": "short",
-          "notional": 19871.99,
+          "notional": 20006.82,
           "entry_px": 0.042739,
-          "unrealized_pnl": 1956.875749,
+          "unrealized_pnl": 1822.039597,
           "leverage": 5
         },
         {
           "coin": "IO",
           "side": "long",
-          "notional": 19659.63,
+          "notional": 19978.37,
           "entry_px": 0.07545,
-          "unrealized_pnl": -3029.225991,
+          "unrealized_pnl": -2710.486217,
           "leverage": 3
         },
         {
           "coin": "SUI",
           "side": "short",
-          "notional": 17045.51,
+          "notional": 17246.35,
           "entry_px": 0.56278,
-          "unrealized_pnl": 533.170914,
+          "unrealized_pnl": 332.330507,
           "leverage": 10
         },
         {
           "coin": "POPCAT",
           "side": "short",
-          "notional": 16996.11,
+          "notional": 16917.17,
           "entry_px": 0.026853,
-          "unrealized_pnl": 523.994455,
+          "unrealized_pnl": 602.939937,
           "leverage": 3
         },
         {
           "coin": "kBONK",
           "side": "short",
-          "notional": 16654.71,
+          "notional": 16716.33,
           "entry_px": 0.003205,
-          "unrealized_pnl": 11558.296158,
+          "unrealized_pnl": 11496.677244,
           "leverage": 10
-        },
-        {
-          "coin": "KAS",
-          "side": "short",
-          "notional": 16588.1,
-          "entry_px": 0.023326,
-          "unrealized_pnl": 1481.259899,
-          "leverage": 3
         },
         {
           "coin": "TIA",
           "side": "short",
-          "notional": 15844.65,
+          "notional": 15939.61,
           "entry_px": 0.23249,
-          "unrealized_pnl": -618.883559,
+          "unrealized_pnl": -713.840144,
           "leverage": 5
         },
         {
@@ -2281,577 +2273,585 @@
         {
           "coin": "LINEA",
           "side": "long",
-          "notional": 15326.57,
+          "notional": 14952.82,
           "entry_px": 0.001729,
-          "unrealized_pnl": 534.074497,
+          "unrealized_pnl": 382.831081,
           "leverage": 3
         },
         {
           "coin": "0G",
           "side": "long",
-          "notional": 14842.67,
-          "entry_px": 0.075994,
-          "unrealized_pnl": -2470.648627,
+          "notional": 14951.68,
+          "entry_px": 0.075966,
+          "unrealized_pnl": -2308.343025,
           "leverage": 3
         },
         {
           "coin": "ENS",
           "side": "short",
-          "notional": 14744.2,
+          "notional": 14833.86,
           "entry_px": 4.68,
-          "unrealized_pnl": 9795.728464,
+          "unrealized_pnl": 9706.064614,
           "leverage": 5
+        },
+        {
+          "coin": "KAS",
+          "side": "short",
+          "notional": 14804.83,
+          "entry_px": 0.023326,
+          "unrealized_pnl": 1157.285596,
+          "leverage": 3
         },
         {
           "coin": "ZK",
           "side": "long",
-          "notional": 14279.29,
+          "notional": 14365.11,
           "entry_px": 0.005737,
-          "unrealized_pnl": 1653.391673,
+          "unrealized_pnl": 1739.212655,
           "leverage": 5
         },
         {
           "coin": "DASH",
           "side": "long",
-          "notional": 13063.75,
+          "notional": 12972.98,
           "entry_px": 27.3258,
-          "unrealized_pnl": 2464.326792,
+          "unrealized_pnl": 2373.560532,
           "leverage": 5
         },
         {
           "coin": "XLM",
           "side": "short",
-          "notional": 12076.04,
+          "notional": 12054.49,
           "entry_px": 0.119271,
-          "unrealized_pnl": 1455.805141,
+          "unrealized_pnl": 1477.361401,
           "leverage": 5
         },
         {
           "coin": "CAKE",
           "side": "short",
-          "notional": 11112.75,
+          "notional": 11162.11,
           "entry_px": 1.54584,
-          "unrealized_pnl": 448.285473,
+          "unrealized_pnl": 398.925393,
           "leverage": 3
         },
         {
           "coin": "TRX",
           "side": "short",
-          "notional": 11053.56,
+          "notional": 11041.97,
           "entry_px": 0.281841,
-          "unrealized_pnl": -171.370914,
+          "unrealized_pnl": -159.787614,
           "leverage": 10
         },
         {
           "coin": "MERL",
           "side": "long",
-          "notional": 10511.87,
+          "notional": 10631.7,
           "entry_px": 0.025939,
-          "unrealized_pnl": -169.598678,
+          "unrealized_pnl": -49.77128,
           "leverage": 3
         },
         {
           "coin": "POLYX",
           "side": "long",
-          "notional": 9714.14,
+          "notional": 9842.74,
           "entry_px": 0.02182,
-          "unrealized_pnl": 104.765312,
+          "unrealized_pnl": 233.359484,
           "leverage": 3
-        },
-        {
-          "coin": "AVAX",
-          "side": "long",
-          "notional": 9597.5,
-          "entry_px": 5.7056,
-          "unrealized_pnl": -364.087649,
-          "leverage": 10
         },
         {
           "coin": "AXS",
           "side": "long",
-          "notional": 9449.67,
-          "entry_px": 0.50978,
-          "unrealized_pnl": 362.061467,
+          "notional": 9751.5,
+          "entry_px": 0.51009,
+          "unrealized_pnl": 546.239261,
           "leverage": 5
         },
         {
-          "coin": "kLUNC",
+          "coin": "AVAX",
           "side": "long",
-          "notional": 8794.13,
-          "entry_px": 0.03599,
-          "unrealized_pnl": -607.219526,
-          "leverage": 3
+          "notional": 9645.51,
+          "entry_px": 5.7056,
+          "unrealized_pnl": -316.074849,
+          "leverage": 10
         },
         {
           "coin": "UMA",
           "side": "long",
-          "notional": 8719.96,
+          "notional": 8849.47,
           "entry_px": 0.20939,
-          "unrealized_pnl": 164.71953,
+          "unrealized_pnl": 294.234001,
+          "leverage": 3
+        },
+        {
+          "coin": "kLUNC",
+          "side": "long",
+          "notional": 8789.17,
+          "entry_px": 0.03599,
+          "unrealized_pnl": -612.182649,
           "leverage": 3
         },
         {
           "coin": "RENDER",
           "side": "long",
-          "notional": 8690.32,
+          "notional": 8768.62,
           "entry_px": 1.02938,
-          "unrealized_pnl": -386.841752,
+          "unrealized_pnl": -308.537912,
           "leverage": 5
         },
         {
           "coin": "ALT",
           "side": "long",
-          "notional": 8284.93,
+          "notional": 8487.05,
           "entry_px": 0.004034,
-          "unrealized_pnl": -483.734375,
+          "unrealized_pnl": -281.609942,
           "leverage": 3
         },
         {
           "coin": "GRAM",
           "side": "short",
-          "notional": 8197.01,
+          "notional": 8281.08,
           "entry_px": 0.706504,
-          "unrealized_pnl": 275.385208,
+          "unrealized_pnl": 191.321288,
           "leverage": 5
         },
         {
           "coin": "ICP",
           "side": "short",
-          "notional": 8098.45,
+          "notional": 8114.43,
           "entry_px": 1.42185,
-          "unrealized_pnl": 193.954481,
+          "unrealized_pnl": 177.974527,
           "leverage": 5
         },
         {
           "coin": "GRASS",
           "side": "short",
-          "notional": 7464.85,
+          "notional": 7524.22,
           "entry_px": 0.32722,
-          "unrealized_pnl": -160.923301,
+          "unrealized_pnl": -220.297427,
           "leverage": 3
         },
         {
           "coin": "SKY",
           "side": "short",
-          "notional": 6751.41,
+          "notional": 6760.98,
           "entry_px": 0.04382,
-          "unrealized_pnl": 235.451853,
+          "unrealized_pnl": 225.885333,
           "leverage": 3
-        },
-        {
-          "coin": "SAND",
-          "side": "short",
-          "notional": 6578.88,
-          "entry_px": 0.03129,
-          "unrealized_pnl": 892.386335,
-          "leverage": 5
         },
         {
           "coin": "S",
           "side": "long",
-          "notional": 6578.69,
+          "notional": 6634.69,
           "entry_px": 0.025618,
-          "unrealized_pnl": -125.271601,
+          "unrealized_pnl": -69.271653,
+          "leverage": 5
+        },
+        {
+          "coin": "SAND",
+          "side": "short",
+          "notional": 6561.93,
+          "entry_px": 0.03129,
+          "unrealized_pnl": 909.339147,
           "leverage": 5
         },
         {
           "coin": "GAS",
           "side": "long",
-          "notional": 5935.87,
+          "notional": 5915.33,
           "entry_px": 0.87119,
-          "unrealized_pnl": -242.712731,
+          "unrealized_pnl": -211.857865,
           "leverage": 3
         },
         {
           "coin": "BIGTIME",
           "side": "long",
-          "notional": 5825.4,
+          "notional": 5876.14,
           "entry_px": 0.005312,
-          "unrealized_pnl": -1875.160237,
+          "unrealized_pnl": -1824.428927,
           "leverage": 3
         },
         {
           "coin": "CHIP",
           "side": "short",
-          "notional": 5742.58,
+          "notional": 5808.37,
           "entry_px": 0.018506,
-          "unrealized_pnl": -832.819292,
+          "unrealized_pnl": -898.612452,
           "leverage": 3
         },
         {
           "coin": "STBL",
           "side": "short",
-          "notional": 4983.18,
+          "notional": 5083.16,
           "entry_px": 0.019442,
-          "unrealized_pnl": 2352.182216,
+          "unrealized_pnl": 2252.201691,
           "leverage": 3
         },
         {
           "coin": "DOGE",
           "side": "short",
-          "notional": 4542.29,
+          "notional": 4557.1,
           "entry_px": 0.047095,
-          "unrealized_pnl": 108.597493,
+          "unrealized_pnl": 93.784393,
           "leverage": 10
         },
         {
           "coin": "PROVE",
           "side": "long",
-          "notional": 4399.81,
+          "notional": 4259.26,
           "entry_px": 0.122741,
-          "unrealized_pnl": -659.124628,
+          "unrealized_pnl": -799.671188,
           "leverage": 3
         },
         {
           "coin": "AR",
           "side": "short",
-          "notional": 4047.38,
+          "notional": 4063.84,
           "entry_px": 2.1904,
-          "unrealized_pnl": 349.36086,
+          "unrealized_pnl": 332.901574,
           "leverage": 5
         },
         {
           "coin": "MNT",
           "side": "long",
-          "notional": 3925.9,
+          "notional": 3937.37,
           "entry_px": 0.18603,
-          "unrealized_pnl": -178.429993,
-          "leverage": 5
-        },
-        {
-          "coin": "OP",
-          "side": "short",
-          "notional": 3397.73,
-          "entry_px": 0.06995,
-          "unrealized_pnl": 452.905472,
+          "unrealized_pnl": -166.957857,
           "leverage": 5
         },
         {
           "coin": "STX",
           "side": "long",
-          "notional": 3372.9,
-          "entry_px": 0.1757,
-          "unrealized_pnl": -9.618893,
+          "notional": 3471.23,
+          "entry_px": 0.17573,
+          "unrealized_pnl": -11.579369,
+          "leverage": 5
+        },
+        {
+          "coin": "OP",
+          "side": "short",
+          "notional": 3418.65,
+          "entry_px": 0.06995,
+          "unrealized_pnl": 431.989588,
           "leverage": 5
         },
         {
           "coin": "GRIFFAIN",
           "side": "long",
-          "notional": 2947.61,
+          "notional": 2975.04,
           "entry_px": 0.009293,
-          "unrealized_pnl": -451.184413,
-          "leverage": 3
-        },
-        {
-          "coin": "SUPER",
-          "side": "long",
-          "notional": 2931.56,
-          "entry_px": 0.108798,
-          "unrealized_pnl": -241.109578,
+          "unrealized_pnl": -423.756238,
           "leverage": 3
         },
         {
           "coin": "YGG",
           "side": "long",
-          "notional": 2774.11,
+          "notional": 2787.75,
           "entry_px": 0.020009,
-          "unrealized_pnl": -99.150522,
+          "unrealized_pnl": -85.508997,
+          "leverage": 3
+        },
+        {
+          "coin": "SUPER",
+          "side": "long",
+          "notional": 2752.16,
+          "entry_px": 0.108798,
+          "unrealized_pnl": -230.212018,
           "leverage": 3
         },
         {
           "coin": "HEMI",
           "side": "short",
-          "notional": 2728.8,
+          "notional": 2751.02,
           "entry_px": 0.002656,
-          "unrealized_pnl": 742.927925,
+          "unrealized_pnl": 720.710693,
           "leverage": 3
         },
         {
           "coin": "SKR",
           "side": "short",
-          "notional": 2493.6,
+          "notional": 2513.5,
           "entry_px": 0.008915,
-          "unrealized_pnl": 40.998858,
+          "unrealized_pnl": 21.097858,
           "leverage": 3
         },
         {
           "coin": "SNX",
           "side": "short",
-          "notional": 1909.13,
+          "notional": 1923.13,
           "entry_px": 0.11655,
-          "unrealized_pnl": 57.907541,
+          "unrealized_pnl": 43.899631,
           "leverage": 3
         },
         {
           "coin": "NEO",
           "side": "long",
-          "notional": 1648.42,
+          "notional": 1618.76,
           "entry_px": 1.3538,
-          "unrealized_pnl": -56.04369,
+          "unrealized_pnl": -59.778727,
           "leverage": 5
         },
         {
           "coin": "MOODENG",
           "side": "long",
-          "notional": 1212.11,
+          "notional": 1209.69,
           "entry_px": 0.024643,
-          "unrealized_pnl": -54.101129,
+          "unrealized_pnl": -56.515989,
           "leverage": 3
         },
         {
           "coin": "XAI",
           "side": "long",
-          "notional": 1020.38,
+          "notional": 1038.77,
           "entry_px": 0.00717,
-          "unrealized_pnl": -629.063732,
+          "unrealized_pnl": -610.6785,
           "leverage": 3
         },
         {
           "coin": "RESOLV",
           "side": "short",
-          "notional": 868.78,
+          "notional": 871.08,
           "entry_px": 0.008051,
-          "unrealized_pnl": 219.073238,
+          "unrealized_pnl": 216.7763,
           "leverage": 3
         },
         {
           "coin": "BANANA",
           "side": "long",
-          "notional": 718.27,
+          "notional": 832.24,
           "entry_px": 3.56036,
-          "unrealized_pnl": 100.190805,
+          "unrealized_pnl": 214.159205,
           "leverage": 3
         },
         {
           "coin": "IMX",
           "side": "long",
-          "notional": 597.44,
+          "notional": 596.41,
           "entry_px": 0.07256,
-          "unrealized_pnl": -21.802229,
+          "unrealized_pnl": -22.826261,
           "leverage": 5
         },
         {
           "coin": "WIF",
           "side": "short",
-          "notional": 584.15,
+          "notional": 584.6,
           "entry_px": 0.120953,
-          "unrealized_pnl": 29.81301,
+          "unrealized_pnl": 29.35617,
           "leverage": 5
         },
         {
           "coin": "BNB",
           "side": "long",
-          "notional": 548.17,
+          "notional": 551.14,
           "entry_px": 458.988,
-          "unrealized_pnl": 2.88856,
+          "unrealized_pnl": 5.85856,
           "leverage": 10
         },
         {
           "coin": "ORDI",
           "side": "short",
-          "notional": 529.57,
+          "notional": 534.91,
           "entry_px": 2.5624,
-          "unrealized_pnl": 98.234892,
+          "unrealized_pnl": 92.893892,
           "leverage": 3
         },
         {
           "coin": "kSHIB",
           "side": "short",
-          "notional": 431.18,
+          "notional": 433.52,
           "entry_px": 0.004635,
-          "unrealized_pnl": 246.335376,
+          "unrealized_pnl": 243.996752,
           "leverage": 10
         },
         {
           "coin": "ANIME",
           "side": "long",
-          "notional": 372.95,
+          "notional": 379.27,
           "entry_px": 0.001924,
-          "unrealized_pnl": 15.50027,
+          "unrealized_pnl": 21.815192,
           "leverage": 3
         },
         {
           "coin": "BSV",
           "side": "long",
-          "notional": 353.23,
+          "notional": 356.59,
           "entry_px": 13.8692,
-          "unrealized_pnl": -0.158967,
+          "unrealized_pnl": 3.204393,
           "leverage": 3
         },
         {
           "coin": "TURBO",
           "side": "short",
-          "notional": 284.78,
+          "notional": 265.83,
           "entry_px": 0.000489,
-          "unrealized_pnl": -34.298662,
+          "unrealized_pnl": -15.34741,
           "leverage": 3
         },
         {
           "coin": "LAYER",
           "side": "short",
-          "notional": 244.97,
+          "notional": 245.8,
           "entry_px": 0.03331,
-          "unrealized_pnl": -1.241621,
+          "unrealized_pnl": -2.068442,
           "leverage": 3
         },
         {
           "coin": "TRB",
           "side": "long",
-          "notional": 236.76,
+          "notional": 239.33,
           "entry_px": 11.5081,
-          "unrealized_pnl": 14.192803,
+          "unrealized_pnl": 16.766957,
           "leverage": 3
         },
         {
           "coin": "ZORA",
           "side": "long",
-          "notional": 217.58,
+          "notional": 219.4,
           "entry_px": 0.003867,
-          "unrealized_pnl": -17.555286,
-          "leverage": 3
-        },
-        {
-          "coin": "DYM",
-          "side": "long",
-          "notional": 171.46,
-          "entry_px": 0.00831,
-          "unrealized_pnl": -5.327343,
+          "unrealized_pnl": -15.731496,
           "leverage": 3
         },
         {
           "coin": "CELO",
           "side": "short",
-          "notional": 170.59,
+          "notional": 172.12,
           "entry_px": 0.060201,
-          "unrealized_pnl": 39.573616,
+          "unrealized_pnl": 38.041067,
+          "leverage": 3
+        },
+        {
+          "coin": "DYM",
+          "side": "long",
+          "notional": 164.16,
+          "entry_px": 0.00831,
+          "unrealized_pnl": -0.60335,
           "leverage": 3
         },
         {
           "coin": "MANTA",
           "side": "short",
-          "notional": 120.0,
+          "notional": 120.94,
           "entry_px": 0.02765,
-          "unrealized_pnl": -1.845803,
+          "unrealized_pnl": -2.785643,
           "leverage": 3
         },
         {
           "coin": "NXPC",
           "side": "short",
-          "notional": 117.23,
+          "notional": 119.03,
           "entry_px": 0.091341,
-          "unrealized_pnl": -9.358998,
+          "unrealized_pnl": -11.152937,
           "leverage": 3
         },
         {
           "coin": "FOGO",
           "side": "long",
-          "notional": 111.64,
+          "notional": 112.76,
           "entry_px": 0.001209,
-          "unrealized_pnl": -0.991882,
+          "unrealized_pnl": 0.125438,
           "leverage": 3
         },
         {
           "coin": "APT",
           "side": "long",
-          "notional": 98.3,
+          "notional": 73.74,
           "entry_px": 0.3325,
-          "unrealized_pnl": -3.937768,
+          "unrealized_pnl": -2.762498,
           "leverage": 10
         },
         {
           "coin": "GOAT",
           "side": "short",
-          "notional": 43.5,
-          "entry_px": 0.010066,
-          "unrealized_pnl": 0.119644,
+          "notional": 59.77,
+          "entry_px": 0.010056,
+          "unrealized_pnl": -1.192902,
           "leverage": 3
         },
         {
           "coin": "MOVE",
           "side": "long",
-          "notional": 29.28,
+          "notional": 29.46,
           "entry_px": 0.004196,
-          "unrealized_pnl": -5.033443,
+          "unrealized_pnl": -4.853549,
           "leverage": 3
         },
         {
           "coin": "SUSHI",
           "side": "long",
-          "notional": 16.48,
+          "notional": 16.6,
           "entry_px": 0.13349,
-          "unrealized_pnl": -0.46866,
+          "unrealized_pnl": -0.35182,
           "leverage": 3
         },
         {
           "coin": "XTEN",
           "side": "long",
-          "notional": 6.57,
+          "notional": 6.55,
           "entry_px": 0.15588,
-          "unrealized_pnl": 0.02436,
+          "unrealized_pnl": 0.00042,
           "leverage": 3
         },
         {
           "coin": "ME",
           "side": "short",
-          "notional": 5.88,
+          "notional": 5.99,
           "entry_px": 0.02947,
-          "unrealized_pnl": 0.442282,
+          "unrealized_pnl": 0.339226,
           "leverage": 3
         },
         {
           "coin": "BLUR",
           "side": "long",
-          "notional": 5.65,
+          "notional": 5.64,
           "entry_px": 0.002658,
-          "unrealized_pnl": 0.426639,
+          "unrealized_pnl": 0.418787,
           "leverage": 3
         },
         {
           "coin": "GMT",
           "side": "long",
-          "notional": 4.47,
+          "notional": 4.49,
           "entry_px": 0.004359,
-          "unrealized_pnl": -0.121684,
+          "unrealized_pnl": -0.100624,
           "leverage": 3
         },
         {
           "coin": "USUAL",
           "side": "long",
-          "notional": 4.33,
+          "notional": 4.35,
           "entry_px": 0.01144,
-          "unrealized_pnl": -0.754611,
+          "unrealized_pnl": -0.732416,
           "leverage": 3
         },
         {
           "coin": "BRETT",
           "side": "long",
-          "notional": 3.37,
+          "notional": 3.44,
           "entry_px": 0.002496,
-          "unrealized_pnl": -0.10147,
+          "unrealized_pnl": -0.02502,
           "leverage": 3
         },
         {
           "coin": "ZETA",
           "side": "long",
-          "notional": 2.69,
+          "notional": 2.73,
           "entry_px": 0.06849,
-          "unrealized_pnl": -5.663984,
+          "unrealized_pnl": -5.618881,
           "leverage": 3
         },
         {
           "coin": "WCT",
           "side": "long",
-          "notional": 2.6,
+          "notional": 2.66,
           "entry_px": 0.024205,
-          "unrealized_pnl": -0.163818,
+          "unrealized_pnl": -0.09918,
           "leverage": 3
         },
         {
           "coin": "RSR",
           "side": "short",
-          "notional": 2.38,
+          "notional": 2.41,
           "entry_px": 0.000963,
-          "unrealized_pnl": 0.079298,
+          "unrealized_pnl": 0.053718,
           "leverage": 3
         },
         {
@@ -2859,7 +2859,7 @@
           "side": "short",
           "notional": 0.53,
           "entry_px": 0.011132,
-          "unrealized_pnl": 0.03978,
+          "unrealized_pnl": 0.032997,
           "leverage": 3
         },
         {
@@ -2867,7 +2867,7 @@
           "side": "short",
           "notional": 0.36,
           "entry_px": 0.032148,
-          "unrealized_pnl": -0.005192,
+          "unrealized_pnl": -0.008778,
           "leverage": 3
         },
         {
@@ -2875,559 +2875,559 @@
           "side": "short",
           "notional": 0.17,
           "entry_px": 0.004105,
-          "unrealized_pnl": -0.00955,
+          "unrealized_pnl": -0.009979,
           "leverage": 3
         }
       ],
-      "total_notional": 153271602.12
+      "total_notional": 154667311.16
     },
     {
       "address": "0xecb63caa47c7c4e77f60f1ce858cf28dc2b82b00",
       "display_name": null,
-      "account_value": 34947422.451708,
+      "account_value": 32480993.139165,
       "positions": [
         {
           "coin": "BTC",
           "side": "short",
-          "notional": 54922524.97,
-          "entry_px": 49813.4,
-          "unrealized_pnl": 741349.90728,
+          "notional": 42631411.58,
+          "entry_px": 49731.8,
+          "unrealized_pnl": 286391.647524,
           "leverage": 20
         },
         {
           "coin": "SOL",
           "side": "short",
-          "notional": 16228597.32,
-          "entry_px": 59.9815,
-          "unrealized_pnl": 217585.065819,
+          "notional": 18678571.34,
+          "entry_px": 59.9872,
+          "unrealized_pnl": 16299.010618,
           "leverage": 20
         },
         {
           "coin": "ETH",
           "side": "short",
-          "notional": 8857478.15,
-          "entry_px": 1596.65,
-          "unrealized_pnl": 97329.1913,
+          "notional": 13338740.04,
+          "entry_px": 1596.74,
+          "unrealized_pnl": -46272.66688,
           "leverage": 15
-        },
-        {
-          "coin": "ZEC",
-          "side": "short",
-          "notional": 5067826.3,
-          "entry_px": 1023.9895,
-          "unrealized_pnl": -36883.911124,
-          "leverage": 5
         },
         {
           "coin": "DOGE",
           "side": "short",
-          "notional": 2722122.85,
-          "entry_px": 0.047636,
-          "unrealized_pnl": 97076.436114,
+          "notional": 2714130.01,
+          "entry_px": 0.047603,
+          "unrealized_pnl": 85748.882515,
           "leverage": 10
         },
         {
           "coin": "PUMP",
           "side": "short",
-          "notional": 2102644.67,
-          "entry_px": 0.003563,
-          "unrealized_pnl": -51568.260126,
+          "notional": 2403842.23,
+          "entry_px": 0.003594,
+          "unrealized_pnl": -56063.768572,
           "leverage": 3
         },
         {
           "coin": "ENA",
           "side": "short",
-          "notional": 1509880.41,
-          "entry_px": 0.122951,
-          "unrealized_pnl": 10906.864483,
+          "notional": 1516983.59,
+          "entry_px": 0.122948,
+          "unrealized_pnl": 3448.575939,
           "leverage": 5
         },
         {
           "coin": "LTC",
           "side": "short",
-          "notional": 1327875.12,
-          "entry_px": 41.6348,
-          "unrealized_pnl": 59612.263857,
+          "notional": 1352686.33,
+          "entry_px": 41.6123,
+          "unrealized_pnl": 53146.458137,
           "leverage": 10
         },
         {
           "coin": "TRX",
           "side": "long",
-          "notional": 1129865.57,
-          "entry_px": 0.282366,
-          "unrealized_pnl": 15447.029298,
-          "leverage": 10
-        },
-        {
-          "coin": "kPEPE",
-          "side": "short",
-          "notional": 811669.59,
-          "entry_px": 0.003871,
-          "unrealized_pnl": 31077.911867,
+          "notional": 1135900.55,
+          "entry_px": 0.28239,
+          "unrealized_pnl": 14258.056198,
           "leverage": 10
         },
         {
           "coin": "XPL",
           "side": "short",
-          "notional": 787394.2,
-          "entry_px": 0.024328,
-          "unrealized_pnl": 14173.70783,
+          "notional": 860630.77,
+          "entry_px": 0.024313,
+          "unrealized_pnl": 10580.431517,
           "leverage": 5
+        },
+        {
+          "coin": "LIT",
+          "side": "short",
+          "notional": 842915.13,
+          "entry_px": 2.371446,
+          "unrealized_pnl": -15064.568444,
+          "leverage": 3
         },
         {
           "coin": "UNI",
           "side": "short",
-          "notional": 746904.4,
-          "entry_px": 4.44369,
-          "unrealized_pnl": -54115.145992,
+          "notional": 749803.17,
+          "entry_px": 4.44444,
+          "unrealized_pnl": -55935.648185,
           "leverage": 10
         },
         {
-          "coin": "TAO",
+          "coin": "kPEPE",
           "side": "short",
-          "notional": 736364.05,
-          "entry_px": 156.483,
-          "unrealized_pnl": -2046.938442,
-          "leverage": 5
-        },
-        {
-          "coin": "VVV",
-          "side": "short",
-          "notional": 687675.49,
-          "entry_px": 36.2615,
-          "unrealized_pnl": 32419.377016,
-          "leverage": 3
+          "notional": 732446.18,
+          "entry_px": 0.003871,
+          "unrealized_pnl": 28443.258494,
+          "leverage": 10
         },
         {
           "coin": "CASHCAT",
           "side": "short",
-          "notional": 675437.46,
-          "entry_px": 0.048121,
-          "unrealized_pnl": 44722.472942,
+          "notional": 701641.78,
+          "entry_px": 0.048046,
+          "unrealized_pnl": 37771.871907,
           "leverage": 3
+        },
+        {
+          "coin": "TAO",
+          "side": "short",
+          "notional": 688805.67,
+          "entry_px": 156.493,
+          "unrealized_pnl": -1476.570903,
+          "leverage": 5
         },
         {
           "coin": "TIA",
           "side": "short",
-          "notional": 658328.72,
-          "entry_px": 0.24515,
-          "unrealized_pnl": 8709.210149,
+          "notional": 662144.0,
+          "entry_px": 0.24514,
+          "unrealized_pnl": 4756.810088,
           "leverage": 5
         },
         {
           "coin": "SUI",
           "side": "short",
-          "notional": 601129.73,
-          "entry_px": 0.55626,
-          "unrealized_pnl": 11612.232516,
+          "notional": 644654.56,
+          "entry_px": 0.55593,
+          "unrealized_pnl": 4415.508337,
           "leverage": 10
         },
         {
           "coin": "VIRTUAL",
           "side": "short",
-          "notional": 577394.14,
-          "entry_px": 0.30223,
-          "unrealized_pnl": 38490.527562,
+          "notional": 579465.15,
+          "entry_px": 0.30201,
+          "unrealized_pnl": 35601.907867,
           "leverage": 5
         },
         {
           "coin": "ASTER",
           "side": "short",
-          "notional": 570066.89,
+          "notional": 570992.13,
           "entry_px": 0.418823,
-          "unrealized_pnl": 37937.402047,
+          "unrealized_pnl": 36884.429199,
           "leverage": 3
-        },
-        {
-          "coin": "LIT",
-          "side": "short",
-          "notional": 532054.92,
-          "entry_px": 2.366073,
-          "unrealized_pnl": 1369.2302,
-          "leverage": 3
-        },
-        {
-          "coin": "CRV",
-          "side": "short",
-          "notional": 415396.46,
-          "entry_px": 0.13367,
-          "unrealized_pnl": 27798.407807,
-          "leverage": 10
         },
         {
           "coin": "NEAR",
           "side": "short",
-          "notional": 412863.45,
-          "entry_px": 2.53351,
-          "unrealized_pnl": 1145.76941,
+          "notional": 549427.56,
+          "entry_px": 2.52812,
+          "unrealized_pnl": 4343.477073,
+          "leverage": 10
+        },
+        {
+          "coin": "VVV",
+          "side": "short",
+          "notional": 548730.73,
+          "entry_px": 35.4693,
+          "unrealized_pnl": 8457.383834,
+          "leverage": 3
+        },
+        {
+          "coin": "ZEC",
+          "side": "short",
+          "notional": 479681.0,
+          "entry_px": 1022.5034,
+          "unrealized_pnl": 2500.947443,
+          "leverage": 5
+        },
+        {
+          "coin": "CRV",
+          "side": "short",
+          "notional": 419772.75,
+          "entry_px": 0.13353,
+          "unrealized_pnl": 24566.975601,
           "leverage": 10
         },
         {
           "coin": "AAVE",
           "side": "short",
-          "notional": 383475.1,
-          "entry_px": 92.8973,
-          "unrealized_pnl": -1294.475693,
-          "leverage": 10
-        },
-        {
-          "coin": "WLD",
-          "side": "long",
-          "notional": 383003.47,
-          "entry_px": 0.24411,
-          "unrealized_pnl": -31509.502932,
-          "leverage": 10
-        },
-        {
-          "coin": "SPX",
-          "side": "short",
-          "notional": 366819.79,
-          "entry_px": 0.26068,
-          "unrealized_pnl": -12285.574385,
-          "leverage": 5
-        },
-        {
-          "coin": "MET",
-          "side": "short",
-          "notional": 361412.17,
-          "entry_px": 0.165922,
-          "unrealized_pnl": -12444.695783,
-          "leverage": 3
-        },
-        {
-          "coin": "kBONK",
-          "side": "short",
-          "notional": 358504.82,
-          "entry_px": 0.001945,
-          "unrealized_pnl": 10114.380677,
-          "leverage": 10
-        },
-        {
-          "coin": "XRP",
-          "side": "short",
-          "notional": 353772.02,
-          "entry_px": 0.75262,
-          "unrealized_pnl": 7351.262908,
-          "leverage": 10
-        },
-        {
-          "coin": "HYPE",
-          "side": "long",
-          "notional": 334414.26,
-          "entry_px": 69.5985,
-          "unrealized_pnl": 1499.332033,
-          "leverage": 3
-        },
-        {
-          "coin": "AVAX",
-          "side": "long",
-          "notional": 324118.58,
-          "entry_px": 5.5252,
-          "unrealized_pnl": -1659.312439,
+          "notional": 385880.76,
+          "entry_px": 92.9071,
+          "unrealized_pnl": -7425.403983,
           "leverage": 10
         },
         {
           "coin": "PAXG",
           "side": "long",
-          "notional": 318622.18,
-          "entry_px": 3568.817,
-          "unrealized_pnl": -886.91857,
+          "notional": 381641.75,
+          "entry_px": 3566.055,
+          "unrealized_pnl": -864.049776,
           "leverage": 5
+        },
+        {
+          "coin": "SPX",
+          "side": "short",
+          "notional": 363071.2,
+          "entry_px": 0.26079,
+          "unrealized_pnl": -11807.306679,
+          "leverage": 5
+        },
+        {
+          "coin": "kBONK",
+          "side": "short",
+          "notional": 358347.78,
+          "entry_px": 0.001945,
+          "unrealized_pnl": 8711.154796,
+          "leverage": 10
+        },
+        {
+          "coin": "HYPE",
+          "side": "short",
+          "notional": 350193.58,
+          "entry_px": 70.0398,
+          "unrealized_pnl": -30.83425,
+          "leverage": 3
+        },
+        {
+          "coin": "XRP",
+          "side": "short",
+          "notional": 339967.22,
+          "entry_px": 0.748821,
+          "unrealized_pnl": 3936.322383,
+          "leverage": 10
         },
         {
           "coin": "PENGU",
           "side": "short",
-          "notional": 280699.14,
-          "entry_px": 0.00346,
-          "unrealized_pnl": -6832.04853,
+          "notional": 336247.25,
+          "entry_px": 0.003481,
+          "unrealized_pnl": -4409.815108,
           "leverage": 5
+        },
+        {
+          "coin": "MET",
+          "side": "short",
+          "notional": 325446.68,
+          "entry_px": 0.165981,
+          "unrealized_pnl": -3949.296299,
+          "leverage": 3
+        },
+        {
+          "coin": "WLD",
+          "side": "long",
+          "notional": 285337.94,
+          "entry_px": 0.24395,
+          "unrealized_pnl": -22173.971413,
+          "leverage": 10
         },
         {
           "coin": "ADA",
           "side": "short",
-          "notional": 221437.33,
-          "entry_px": 0.125734,
-          "unrealized_pnl": 4098.120406,
+          "notional": 232792.36,
+          "entry_px": 0.125647,
+          "unrealized_pnl": 1677.48823,
+          "leverage": 10
+        },
+        {
+          "coin": "AVAX",
+          "side": "long",
+          "notional": 231718.41,
+          "entry_px": 5.5247,
+          "unrealized_pnl": -6.685043,
           "leverage": 10
         },
         {
           "coin": "TRUMP",
           "side": "long",
-          "notional": 206768.17,
-          "entry_px": 0.7561,
-          "unrealized_pnl": -7524.070019,
+          "notional": 206013.24,
+          "entry_px": 0.75544,
+          "unrealized_pnl": -4449.970204,
           "leverage": 10
         },
         {
           "coin": "EIGEN",
           "side": "short",
-          "notional": 188314.5,
-          "entry_px": 0.0759,
-          "unrealized_pnl": 21918.59834,
+          "notional": 187586.79,
+          "entry_px": 0.0758,
+          "unrealized_pnl": 22979.691155,
           "leverage": 5
         },
         {
-          "coin": "ZRO",
-          "side": "short",
-          "notional": 172235.97,
-          "entry_px": 0.5359,
-          "unrealized_pnl": -10127.36675,
-          "leverage": 5
+          "coin": "LINK",
+          "side": "long",
+          "notional": 179500.89,
+          "entry_px": 7.64165,
+          "unrealized_pnl": -5217.827046,
+          "leverage": 10
         },
         {
           "coin": "LDO",
           "side": "short",
-          "notional": 168873.99,
-          "entry_px": 0.21386,
-          "unrealized_pnl": -462.238589,
+          "notional": 169068.86,
+          "entry_px": 0.21388,
+          "unrealized_pnl": -178.686972,
           "leverage": 5
         },
         {
           "coin": "ONDO",
           "side": "long",
-          "notional": 168607.77,
-          "entry_px": 0.142276,
-          "unrealized_pnl": -9721.768988,
+          "notional": 165301.04,
+          "entry_px": 0.142044,
+          "unrealized_pnl": -9271.781146,
           "leverage": 10
-        },
-        {
-          "coin": "STRK",
-          "side": "short",
-          "notional": 167466.55,
-          "entry_px": 0.07636,
-          "unrealized_pnl": 1658.879468,
-          "leverage": 3
         },
         {
           "coin": "BCH",
           "side": "short",
-          "notional": 164794.63,
+          "notional": 164758.77,
           "entry_px": 183.416,
-          "unrealized_pnl": -361.777774,
+          "unrealized_pnl": -325.917774,
           "leverage": 10
         },
         {
-          "coin": "LINK",
+          "coin": "ZRO",
+          "side": "short",
+          "notional": 163070.06,
+          "entry_px": 0.53683,
+          "unrealized_pnl": -8214.853393,
+          "leverage": 5
+        },
+        {
+          "coin": "ARB",
           "side": "long",
-          "notional": 164766.83,
-          "entry_px": 7.66284,
-          "unrealized_pnl": -6377.482154,
+          "notional": 151582.01,
+          "entry_px": 0.09707,
+          "unrealized_pnl": -3746.834327,
           "leverage": 10
         },
         {
           "coin": "WIF",
           "side": "short",
-          "notional": 145093.9,
-          "entry_px": 0.12173,
-          "unrealized_pnl": 8385.608083,
-          "leverage": 5
-        },
-        {
-          "coin": "GRAM",
-          "side": "short",
-          "notional": 139065.53,
-          "entry_px": 0.691139,
-          "unrealized_pnl": 1546.093777,
+          "notional": 145680.26,
+          "entry_px": 0.121642,
+          "unrealized_pnl": 8187.357811,
           "leverage": 5
         },
         {
           "coin": "MELANIA",
           "side": "long",
-          "notional": 138668.88,
+          "notional": 139812.35,
           "entry_px": 0.0477,
-          "unrealized_pnl": -18015.065691,
+          "unrealized_pnl": -16827.983546,
           "leverage": 3
         },
         {
-          "coin": "ARB",
-          "side": "long",
-          "notional": 136555.95,
-          "entry_px": 0.09731,
-          "unrealized_pnl": -4526.89427,
-          "leverage": 10
+          "coin": "STRK",
+          "side": "short",
+          "notional": 134094.32,
+          "entry_px": 0.07638,
+          "unrealized_pnl": -2579.263473,
+          "leverage": 3
+        },
+        {
+          "coin": "GRAM",
+          "side": "short",
+          "notional": 123515.23,
+          "entry_px": 0.690038,
+          "unrealized_pnl": -91.463075,
+          "leverage": 5
         },
         {
           "coin": "BNB",
           "side": "short",
-          "notional": 116839.85,
-          "entry_px": 465.522,
-          "unrealized_pnl": 1038.730059,
-          "leverage": 5
-        },
-        {
-          "coin": "AVNT",
-          "side": "short",
-          "notional": 111285.74,
-          "entry_px": 0.048572,
-          "unrealized_pnl": 23586.823764,
-          "leverage": 5
-        },
-        {
-          "coin": "MORPHO",
-          "side": "short",
-          "notional": 105621.27,
-          "entry_px": 1.52681,
-          "unrealized_pnl": 3297.139926,
+          "notional": 120929.1,
+          "entry_px": 465.421,
+          "unrealized_pnl": 391.334152,
           "leverage": 5
         },
         {
           "coin": "WLFI",
           "side": "short",
-          "notional": 104374.48,
-          "entry_px": 0.006297,
-          "unrealized_pnl": 1068.723584,
+          "notional": 116330.89,
+          "entry_px": 0.006302,
+          "unrealized_pnl": -962.835288,
+          "leverage": 5
+        },
+        {
+          "coin": "AVNT",
+          "side": "short",
+          "notional": 112866.37,
+          "entry_px": 0.048409,
+          "unrealized_pnl": 15778.386552,
           "leverage": 5
         },
         {
           "coin": "SEI",
           "side": "short",
-          "notional": 103289.49,
-          "entry_px": 0.030606,
-          "unrealized_pnl": 4357.337452,
+          "notional": 109702.9,
+          "entry_px": 0.03055,
+          "unrealized_pnl": 3383.743022,
+          "leverage": 5
+        },
+        {
+          "coin": "MORPHO",
+          "side": "short",
+          "notional": 105433.84,
+          "entry_px": 1.52492,
+          "unrealized_pnl": 3939.575703,
           "leverage": 5
         },
         {
           "coin": "PYTH",
           "side": "short",
-          "notional": 100963.89,
-          "entry_px": 0.041445,
-          "unrealized_pnl": 6584.886468,
+          "notional": 103322.85,
+          "entry_px": 0.041393,
+          "unrealized_pnl": 5859.562542,
           "leverage": 5
         },
         {
           "coin": "POPCAT",
           "side": "short",
-          "notional": 88022.04,
-          "entry_px": 0.026094,
-          "unrealized_pnl": 149.786638,
+          "notional": 92084.04,
+          "entry_px": 0.026103,
+          "unrealized_pnl": 620.124088,
           "leverage": 3
         },
         {
           "coin": "PONS",
           "side": "short",
-          "notional": 87654.56,
-          "entry_px": 0.122106,
-          "unrealized_pnl": 11707.028782,
+          "notional": 87513.59,
+          "entry_px": 0.121982,
+          "unrealized_pnl": 8442.639942,
           "leverage": 3
         },
         {
           "coin": "2Z",
           "side": "long",
-          "notional": 71295.86,
-          "entry_px": 0.012671,
-          "unrealized_pnl": -297.971786,
-          "leverage": 3
-        },
-        {
-          "coin": "APT",
-          "side": "long",
-          "notional": 55727.1,
-          "entry_px": 0.3242,
-          "unrealized_pnl": -788.082915,
-          "leverage": 10
-        },
-        {
-          "coin": "USELESS",
-          "side": "long",
-          "notional": 49458.73,
-          "entry_px": 0.106948,
-          "unrealized_pnl": -3817.008894,
-          "leverage": 3
-        },
-        {
-          "coin": "JUP",
-          "side": "long",
-          "notional": 48859.41,
-          "entry_px": 0.196431,
-          "unrealized_pnl": -2740.249081,
-          "leverage": 5
-        },
-        {
-          "coin": "FARTCOIN",
-          "side": "short",
-          "notional": 43656.92,
-          "entry_px": 0.05936,
-          "unrealized_pnl": -212.935988,
+          "notional": 78581.2,
+          "entry_px": 0.012693,
+          "unrealized_pnl": 2409.16311,
           "leverage": 3
         },
         {
           "coin": "ATOM",
           "side": "short",
-          "notional": 42675.63,
-          "entry_px": 0.9813,
-          "unrealized_pnl": 1336.981091,
+          "notional": 64415.97,
+          "entry_px": 0.9726,
+          "unrealized_pnl": 1410.45499,
+          "leverage": 5
+        },
+        {
+          "coin": "FARTCOIN",
+          "side": "short",
+          "notional": 49674.57,
+          "entry_px": 0.05944,
+          "unrealized_pnl": -492.239108,
+          "leverage": 3
+        },
+        {
+          "coin": "JUP",
+          "side": "short",
+          "notional": 40745.99,
+          "entry_px": 0.190198,
+          "unrealized_pnl": -34.626552,
           "leverage": 5
         },
         {
           "coin": "kFLOKI",
           "side": "short",
-          "notional": 40320.37,
+          "notional": 40058.08,
           "entry_px": 0.015245,
-          "unrealized_pnl": 2079.907407,
+          "unrealized_pnl": 2142.056578,
           "leverage": 5
         },
         {
-          "coin": "SNX",
+          "coin": "USELESS",
           "side": "long",
-          "notional": 32372.31,
-          "entry_px": 0.12921,
-          "unrealized_pnl": -4605.908548,
+          "notional": 39683.42,
+          "entry_px": 0.106813,
+          "unrealized_pnl": -3792.054191,
           "leverage": 3
         },
         {
           "coin": "XLM",
           "side": "long",
-          "notional": 31768.61,
-          "entry_px": 0.110552,
-          "unrealized_pnl": -1227.566109,
+          "notional": 39329.07,
+          "entry_px": 0.109858,
+          "unrealized_pnl": -1335.698819,
           "leverage": 5
+        },
+        {
+          "coin": "SNX",
+          "side": "long",
+          "notional": 31495.07,
+          "entry_px": 0.12921,
+          "unrealized_pnl": -4217.781751,
+          "leverage": 3
+        },
+        {
+          "coin": "APT",
+          "side": "long",
+          "notional": 31182.49,
+          "entry_px": 0.3242,
+          "unrealized_pnl": -362.041914,
+          "leverage": 10
         },
         {
           "coin": "AIXBT",
           "side": "short",
-          "notional": 24526.26,
-          "entry_px": 0.010658,
-          "unrealized_pnl": 725.889973,
-          "leverage": 3
-        },
-        {
-          "coin": "MON",
-          "side": "short",
-          "notional": 20634.28,
-          "entry_px": 0.00892,
-          "unrealized_pnl": 1071.770909,
+          "notional": 24461.81,
+          "entry_px": 0.010645,
+          "unrealized_pnl": 373.713704,
           "leverage": 3
         },
         {
           "coin": "GRASS",
           "side": "short",
-          "notional": 17358.05,
-          "entry_px": 0.33599,
-          "unrealized_pnl": 81.3301,
+          "notional": 16343.91,
+          "entry_px": 0.33592,
+          "unrealized_pnl": -56.480108,
+          "leverage": 3
+        },
+        {
+          "coin": "MON",
+          "side": "long",
+          "notional": 15928.61,
+          "entry_px": 0.008588,
+          "unrealized_pnl": 96.04356,
           "leverage": 3
         },
         {
           "coin": "STBL",
           "side": "short",
-          "notional": 5834.29,
-          "entry_px": 0.013488,
-          "unrealized_pnl": 123.834116,
+          "notional": 1510.48,
+          "entry_px": 0.013486,
+          "unrealized_pnl": 1.459416,
           "leverage": 3
         },
         {
           "coin": "PURR",
           "side": "long",
-          "notional": 9.02,
+          "notional": 9.14,
           "entry_px": 0.087038,
-          "unrealized_pnl": -1.50799,
+          "unrealized_pnl": -1.395218,
           "leverage": 3
         },
         {
           "coin": "MOODENG",
           "side": "long",
-          "notional": 5.78,
+          "notional": 5.77,
           "entry_px": 0.094647,
-          "unrealized_pnl": -17.40872,
+          "unrealized_pnl": -17.420235,
           "leverage": 3
         },
         {
@@ -3435,39 +3435,39 @@
           "side": "long",
           "notional": 2.9,
           "entry_px": 1.1562,
-          "unrealized_pnl": -7.50618,
+          "unrealized_pnl": -7.50438,
           "leverage": 5
         },
         {
           "coin": "CHIP",
           "side": "long",
-          "notional": 2.86,
+          "notional": 2.89,
           "entry_px": 0.03071,
-          "unrealized_pnl": -1.196448,
+          "unrealized_pnl": -1.163712,
           "leverage": 3
         },
         {
           "coin": "KAITO",
           "side": "long",
-          "notional": 2.62,
+          "notional": 2.66,
           "entry_px": 0.34043,
-          "unrealized_pnl": -5.88675,
+          "unrealized_pnl": -5.851,
           "leverage": 5
         },
         {
           "coin": "BERA",
           "side": "long",
-          "notional": 2.48,
+          "notional": 2.53,
           "entry_px": 0.2609,
-          "unrealized_pnl": -7.144098,
+          "unrealized_pnl": -7.099449,
           "leverage": 5
         },
         {
           "coin": "GOAT",
           "side": "long",
-          "notional": 2.35,
+          "notional": 2.4,
           "entry_px": 0.046428,
-          "unrealized_pnl": -8.515026,
+          "unrealized_pnl": -8.463078,
           "leverage": 3
         },
         {
@@ -3483,15 +3483,15 @@
           "side": "short",
           "notional": 2.0,
           "entry_px": 7.83,
-          "unrealized_pnl": 1.133176,
+          "unrealized_pnl": 1.13304,
           "leverage": 5
         },
         {
           "coin": "kSHIB",
           "side": "short",
-          "notional": 1.72,
+          "notional": 1.73,
           "entry_px": 0.014599,
-          "unrealized_pnl": 6.803016,
+          "unrealized_pnl": 6.793672,
           "leverage": 10
         },
         {
@@ -3499,7 +3499,7 @@
           "side": "short",
           "notional": 0.72,
           "entry_px": 0.6031,
-          "unrealized_pnl": 1.754349,
+          "unrealized_pnl": 1.754595,
           "leverage": 5
         },
         {
@@ -3507,15 +3507,15 @@
           "side": "long",
           "notional": 0.5,
           "entry_px": 0.026761,
-          "unrealized_pnl": -3.222341,
+          "unrealized_pnl": -3.218171,
           "leverage": 3
         },
         {
           "coin": "TURBO",
           "side": "long",
-          "notional": 0.47,
+          "notional": 0.44,
           "entry_px": 0.002621,
-          "unrealized_pnl": -1.761445,
+          "unrealized_pnl": -1.793006,
           "leverage": 3
         },
         {
@@ -3523,7 +3523,7 @@
           "side": "long",
           "notional": 0.2,
           "entry_px": 1.141,
-          "unrealized_pnl": -6.64512,
+          "unrealized_pnl": -6.644442,
           "leverage": 3
         },
         {
@@ -3531,7 +3531,7 @@
           "side": "long",
           "notional": 0.2,
           "entry_px": 1.8125,
-          "unrealized_pnl": -5.24205,
+          "unrealized_pnl": -5.240079,
           "leverage": 3
         },
         {
@@ -3539,7 +3539,7 @@
           "side": "long",
           "notional": 0.17,
           "entry_px": 0.15174,
-          "unrealized_pnl": -2.513223,
+          "unrealized_pnl": -2.512338,
           "leverage": 3
         },
         {
@@ -3547,7 +3547,7 @@
           "side": "long",
           "notional": 0.06,
           "entry_px": 1.5,
-          "unrealized_pnl": -3.092439,
+          "unrealized_pnl": -3.091431,
           "leverage": 3
         },
         {
@@ -3555,287 +3555,287 @@
           "side": "long",
           "notional": 0.06,
           "entry_px": 0.053636,
-          "unrealized_pnl": -5.94931,
+          "unrealized_pnl": -5.947966,
           "leverage": 3
         }
       ],
-      "total_notional": 109031561.82
+      "total_notional": 99645635.8
     },
     {
       "address": "0x45d26f28196d226497130c4bac709d808fed4029",
       "display_name": null,
-      "account_value": 10330041.317776,
+      "account_value": 9850827.504811,
       "positions": [
         {
           "coin": "HYPE",
           "side": "short",
-          "notional": 30285717.48,
+          "notional": 30335521.68,
           "entry_px": 28.7925,
-          "unrealized_pnl": -17816242.791727,
+          "unrealized_pnl": -17866046.991727,
           "leverage": 10
         },
         {
           "coin": "ETH",
           "side": "short",
-          "notional": 22037373.0,
+          "notional": 22352085.0,
           "entry_px": 2443.6,
-          "unrealized_pnl": 12050909.464533,
+          "unrealized_pnl": 11736197.464533,
           "leverage": 20
         },
         {
           "coin": "BTC",
           "side": "short",
-          "notional": 19664400.0,
+          "notional": 19760000.0,
           "entry_px": 77001.5,
-          "unrealized_pnl": 11136238.69988,
+          "unrealized_pnl": 11040638.69988,
           "leverage": 20
         },
         {
           "coin": "ZEC",
           "side": "short",
-          "notional": 5394786.7,
+          "notional": 5316904.4,
           "entry_px": 833.4375,
-          "unrealized_pnl": -1038408.7269,
+          "unrealized_pnl": -960526.4269,
           "leverage": 5
         },
         {
           "coin": "PUMP",
           "side": "short",
-          "notional": 4670395.55,
+          "notional": 4702340.8,
           "entry_px": 0.004715,
-          "unrealized_pnl": 1355215.923034,
+          "unrealized_pnl": 1323270.673034,
           "leverage": 3
         },
         {
           "coin": "NEAR",
           "side": "short",
-          "notional": 2298326.62,
+          "notional": 2281048.02,
           "entry_px": 3.26165,
-          "unrealized_pnl": 667823.27578,
+          "unrealized_pnl": 685101.87578,
           "leverage": 10
         },
         {
           "coin": "XRP",
           "side": "short",
-          "notional": 1772236.53,
+          "notional": 1778820.75,
           "entry_px": 1.483196,
-          "unrealized_pnl": 1791884.081126,
+          "unrealized_pnl": 1785299.861126,
           "leverage": 20
         },
         {
           "coin": "SOL",
           "side": "short",
-          "notional": 1730174.64,
+          "notional": 1751300.7,
           "entry_px": 93.2845,
-          "unrealized_pnl": 995601.33949,
+          "unrealized_pnl": 974475.27949,
           "leverage": 20
         },
         {
           "coin": "AAVE",
           "side": "short",
-          "notional": 1466203.34,
+          "notional": 1489250.33,
           "entry_px": 118.4015,
-          "unrealized_pnl": 395187.8374,
+          "unrealized_pnl": 372140.8514,
           "leverage": 10
         },
         {
           "coin": "LINK",
           "side": "short",
-          "notional": 1442379.45,
+          "notional": 1451743.9,
           "entry_px": 11.54211,
-          "unrealized_pnl": 814103.9797,
+          "unrealized_pnl": 804739.5297,
           "leverage": 10
         },
         {
           "coin": "DOGE",
           "side": "short",
-          "notional": 1295805.0,
+          "notional": 1299748.24,
           "entry_px": 0.095443,
-          "unrealized_pnl": 1392464.553625,
+          "unrealized_pnl": 1388521.313625,
           "leverage": 10
         },
         {
           "coin": "ENA",
           "side": "short",
-          "notional": 854805.0,
+          "notional": 858690.0,
           "entry_px": 0.520929,
-          "unrealized_pnl": 2791698.141432,
+          "unrealized_pnl": 2787813.141432,
           "leverage": 10
         },
         {
           "coin": "UNI",
           "side": "short",
-          "notional": 627935.4,
+          "notional": 629157.63,
           "entry_px": 8.05042,
-          "unrealized_pnl": 426670.48507,
+          "unrealized_pnl": 425448.25507,
           "leverage": 10
         },
         {
           "coin": "VVV",
           "side": "short",
-          "notional": 547280.4,
+          "notional": 551909.8,
           "entry_px": 14.7728,
-          "unrealized_pnl": -313869.472571,
+          "unrealized_pnl": -318498.872571,
           "leverage": 3
         },
         {
           "coin": "kPEPE",
           "side": "short",
-          "notional": 478803.6,
+          "notional": 478546.8,
           "entry_px": 0.0038,
-          "unrealized_pnl": 9240.541893,
+          "unrealized_pnl": 9497.341893,
           "leverage": 10
         },
         {
           "coin": "FARTCOIN",
           "side": "short",
-          "notional": 438372.91,
+          "notional": 440795.67,
           "entry_px": 0.63634,
-          "unrealized_pnl": 4233510.201195,
+          "unrealized_pnl": 4231087.440195,
           "leverage": 5
         },
         {
           "coin": "ZRO",
           "side": "short",
-          "notional": 325458.01,
+          "notional": 323018.13,
           "entry_px": 1.30729,
-          "unrealized_pnl": 421527.795898,
+          "unrealized_pnl": 423967.673898,
           "leverage": 5
         },
         {
           "coin": "TAO",
           "side": "short",
-          "notional": 296578.8,
+          "notional": 296408.7,
           "entry_px": 321.714,
-          "unrealized_pnl": 311462.39139,
+          "unrealized_pnl": 311632.49139,
           "leverage": 5
         },
         {
           "coin": "CASHCAT",
           "side": "short",
-          "notional": 252975.35,
+          "notional": 255338.77,
           "entry_px": 0.116438,
-          "unrealized_pnl": 399142.476656,
+          "unrealized_pnl": 396779.058482,
           "leverage": 3
         },
         {
           "coin": "ONDO",
           "side": "short",
-          "notional": 242934.95,
+          "notional": 242772.5,
           "entry_px": 0.44836,
-          "unrealized_pnl": 566355.428597,
+          "unrealized_pnl": 566517.878597,
           "leverage": 10
         },
         {
           "coin": "MON",
           "side": "short",
-          "notional": 237552.0,
+          "notional": 241948.0,
           "entry_px": 0.030434,
-          "unrealized_pnl": 614621.019249,
+          "unrealized_pnl": 610225.019249,
           "leverage": 5
         },
         {
           "coin": "BNB",
           "side": "short",
-          "notional": 59079.68,
+          "notional": 59381.76,
           "entry_px": 697.335,
-          "unrealized_pnl": 30179.23437,
+          "unrealized_pnl": 29877.15437,
           "leverage": 10
         },
         {
           "coin": "kSHIB",
           "side": "short",
-          "notional": 56271.25,
+          "notional": 56576.45,
           "entry_px": 0.014903,
-          "unrealized_pnl": 228018.14509,
+          "unrealized_pnl": 227712.94509,
           "leverage": 10
         },
         {
           "coin": "AVAX",
           "side": "short",
-          "notional": 54273.16,
+          "notional": 54527.8,
           "entry_px": 49.454,
-          "unrealized_pnl": 433838.23619,
+          "unrealized_pnl": 433583.59019,
           "leverage": 10
         },
         {
           "coin": "TRX",
           "side": "short",
-          "notional": 52675.52,
+          "notional": 52620.32,
           "entry_px": 0.316884,
-          "unrealized_pnl": 5631.251706,
+          "unrealized_pnl": 5686.451706,
           "leverage": 10
         },
         {
           "coin": "XPL",
           "side": "short",
-          "notional": 50204.7,
+          "notional": 50437.8,
           "entry_px": 0.104139,
-          "unrealized_pnl": 168487.589306,
+          "unrealized_pnl": 168254.489306,
           "leverage": 5
         },
         {
           "coin": "ARB",
           "side": "short",
-          "notional": 47010.79,
+          "notional": 47270.27,
           "entry_px": 0.96678,
-          "unrealized_pnl": 435412.616214,
+          "unrealized_pnl": 435153.136214,
           "leverage": 10
         },
         {
           "coin": "MOODENG",
           "side": "short",
-          "notional": 42369.44,
+          "notional": 42285.02,
           "entry_px": 0.471415,
-          "unrealized_pnl": 804293.497658,
+          "unrealized_pnl": 804377.909658,
           "leverage": 3
         },
         {
           "coin": "ASTER",
           "side": "short",
-          "notional": 39271.0,
+          "notional": 39341.0,
           "entry_px": 0.6912,
-          "unrealized_pnl": 29849.06843,
+          "unrealized_pnl": 29779.06843,
           "leverage": 3
         },
         {
           "coin": "ETHFI",
           "side": "short",
-          "notional": 37709.1,
+          "notional": 37718.46,
           "entry_px": 0.60365,
-          "unrealized_pnl": 32918.907172,
+          "unrealized_pnl": 32909.547172,
           "leverage": 5
         },
         {
           "coin": "SPX",
           "side": "short",
-          "notional": 37644.07,
+          "notional": 37603.62,
           "entry_px": 1.67172,
-          "unrealized_pnl": 195561.25317,
+          "unrealized_pnl": 195601.70817,
           "leverage": 5
         },
         {
           "coin": "CRV",
           "side": "short",
-          "notional": 33510.57,
+          "notional": 33732.51,
           "entry_px": 0.80767,
-          "unrealized_pnl": 182460.613812,
+          "unrealized_pnl": 182238.671812,
           "leverage": 10
         },
         {
           "coin": "VIRTUAL",
           "side": "short",
-          "notional": 26786.03,
+          "notional": 26888.08,
           "entry_px": 2.33415,
-          "unrealized_pnl": 193791.647807,
+          "unrealized_pnl": 193689.587807,
           "leverage": 5
         },
         {
           "coin": "PENGU",
           "side": "short",
-          "notional": 24811.16,
+          "notional": 24671.3,
           "entry_px": 0.028834,
-          "unrealized_pnl": 176826.451257,
+          "unrealized_pnl": 176966.311257,
           "leverage": 5
         },
         {
@@ -3849,489 +3849,489 @@
         {
           "coin": "INIT",
           "side": "short",
-          "notional": 19484.0,
+          "notional": 20008.0,
           "entry_px": 0.810288,
-          "unrealized_pnl": 61544.804265,
+          "unrealized_pnl": 61020.804265,
           "leverage": 3
         },
         {
           "coin": "2Z",
           "side": "short",
-          "notional": 19256.59,
+          "notional": 19982.97,
           "entry_px": 0.623842,
-          "unrealized_pnl": 932726.591278,
+          "unrealized_pnl": 932000.215278,
           "leverage": 3
         },
         {
           "coin": "STX",
           "side": "short",
-          "notional": 17663.18,
+          "notional": 17655.12,
           "entry_px": 2.02824,
-          "unrealized_pnl": 186783.87547,
+          "unrealized_pnl": 186791.93947,
           "leverage": 5
         },
         {
           "coin": "POL",
           "side": "short",
-          "notional": 9728.93,
+          "notional": 9700.24,
           "entry_px": 0.719196,
-          "unrealized_pnl": 116849.65358,
+          "unrealized_pnl": 116878.34158,
           "leverage": 5
         },
         {
           "coin": "FIL",
           "side": "short",
-          "notional": 8835.88,
+          "notional": 8918.78,
           "entry_px": 7.90791,
-          "unrealized_pnl": 146159.2375,
+          "unrealized_pnl": 146076.3295,
           "leverage": 5
         },
         {
           "coin": "CHIP",
           "side": "short",
-          "notional": 8608.26,
+          "notional": 8702.86,
           "entry_px": 0.078822,
-          "unrealized_pnl": 22723.650111,
+          "unrealized_pnl": 22629.045111,
           "leverage": 3
         },
         {
           "coin": "kFLOKI",
           "side": "short",
-          "notional": 7466.47,
+          "notional": 7453.08,
           "entry_px": 0.230632,
-          "unrealized_pnl": 111309.078934,
+          "unrealized_pnl": 111322.468934,
           "leverage": 5
         },
         {
           "coin": "GRASS",
           "side": "short",
-          "notional": 6696.4,
+          "notional": 6741.8,
           "entry_px": 0.45442,
-          "unrealized_pnl": 2392.172014,
+          "unrealized_pnl": 2346.772014,
           "leverage": 3
         },
         {
           "coin": "OP",
           "side": "short",
-          "notional": 4723.11,
+          "notional": 4751.41,
           "entry_px": 2.26298,
-          "unrealized_pnl": 168395.17416,
+          "unrealized_pnl": 168366.86916,
           "leverage": 5
         },
         {
           "coin": "kBONK",
           "side": "short",
-          "notional": 4505.34,
+          "notional": 4519.62,
           "entry_px": 0.024837,
-          "unrealized_pnl": 54607.997873,
+          "unrealized_pnl": 54593.717873,
           "leverage": 10
         },
         {
           "coin": "SEI",
           "side": "short",
-          "notional": 4112.08,
+          "notional": 4149.04,
           "entry_px": 0.589749,
-          "unrealized_pnl": 78452.914726,
+          "unrealized_pnl": 78415.954726,
           "leverage": 5
         },
         {
           "coin": "SYRUP",
           "side": "short",
-          "notional": 1931.91,
+          "notional": 1954.41,
           "entry_px": 0.549201,
-          "unrealized_pnl": 14544.140848,
+          "unrealized_pnl": 14521.640848,
           "leverage": 3
         }
       ],
-      "total_notional": 97058537.63
+      "total_notional": 97538355.82
     },
     {
       "address": "0xfc667adba8d4837586078f4fdcdc29804337ca06",
       "display_name": null,
-      "account_value": 14331133.497387,
+      "account_value": 16260729.182184,
       "positions": [
         {
           "coin": "BTC",
           "side": "short",
-          "notional": 18539575.13,
+          "notional": 18609176.12,
           "entry_px": 49369.7,
-          "unrealized_pnl": 82886.601732,
+          "unrealized_pnl": -11399.260505,
           "leverage": 20
         },
         {
           "coin": "HYPE",
           "side": "long",
-          "notional": 6282650.27,
-          "entry_px": 68.8632,
-          "unrealized_pnl": 94242.913627,
+          "notional": 6514069.26,
+          "entry_px": 68.9241,
+          "unrealized_pnl": 104332.22528,
           "leverage": 5
         },
         {
           "coin": "NEAR",
           "side": "short",
-          "notional": 2870100.97,
+          "notional": 2849425.79,
           "entry_px": 2.3621,
-          "unrealized_pnl": -186749.200702,
+          "unrealized_pnl": -166074.022542,
           "leverage": 10
         },
         {
           "coin": "XRP",
           "side": "long",
-          "notional": 2365761.98,
+          "notional": 2375227.59,
           "entry_px": 0.820792,
-          "unrealized_pnl": -267901.133465,
+          "unrealized_pnl": -258435.518615,
           "leverage": 20
         },
         {
           "coin": "ETH",
           "side": "short",
-          "notional": 2082942.72,
-          "entry_px": 1580.32,
-          "unrealized_pnl": 1357.153637,
+          "notional": 1354999.74,
+          "entry_px": 1580.34,
+          "unrealized_pnl": -18566.161074,
           "leverage": 20
-        },
-        {
-          "coin": "ZEC",
-          "side": "long",
-          "notional": 821123.03,
-          "entry_px": 932.2154,
-          "unrealized_pnl": 79032.914621,
-          "leverage": 10
         },
         {
           "coin": "SOL",
           "side": "long",
-          "notional": 584910.02,
+          "notional": 544344.05,
           "entry_px": 60.4188,
-          "unrealized_pnl": -12163.103956,
+          "unrealized_pnl": -4394.027196,
           "leverage": 20
+        },
+        {
+          "coin": "ZEC",
+          "side": "long",
+          "notional": 486119.88,
+          "entry_px": 965.4968,
+          "unrealized_pnl": 24708.946356,
+          "leverage": 10
         },
         {
           "coin": "PAXG",
           "side": "long",
-          "notional": 259554.94,
+          "notional": 259488.5,
           "entry_px": 4091.681,
-          "unrealized_pnl": -38855.497857,
+          "unrealized_pnl": -38921.937998,
           "leverage": 8
         }
       ],
-      "total_notional": 33806619.06
+      "total_notional": 32992850.93
     },
     {
       "address": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
       "display_name": null,
-      "account_value": 2382872.019703,
+      "account_value": 2438319.982604,
       "positions": [
         {
           "coin": "AAVE",
           "side": "short",
-          "notional": 8956934.96,
+          "notional": 9102802.74,
           "entry_px": 93.4231,
-          "unrealized_pnl": 20290.88635,
+          "unrealized_pnl": -125576.89109,
           "leverage": 10
         },
         {
           "coin": "XMR",
           "side": "short",
-          "notional": 7427107.71,
-          "entry_px": 354.47,
-          "unrealized_pnl": -767468.06798,
+          "notional": 7944010.64,
+          "entry_px": 356.945,
+          "unrealized_pnl": -810111.03637,
           "leverage": 5
         }
       ],
-      "total_notional": 16384042.67
+      "total_notional": 17046813.38
     },
     {
       "address": "0xf818fa41af44a1b42ba7433f4ec472be40a2c268",
       "display_name": null,
-      "account_value": 541292.507654,
+      "account_value": 546821.726904,
       "positions": [
         {
           "coin": "XMR",
           "side": "short",
-          "notional": 592965.0,
+          "notional": 596220.0,
           "entry_px": 495.947,
-          "unrealized_pnl": 150955.56544,
+          "unrealized_pnl": 147700.56544,
           "leverage": 5
         },
         {
           "coin": "ZEC",
           "side": "short",
-          "notional": 516050.0,
+          "notional": 508600.0,
           "entry_px": 1254.6799,
-          "unrealized_pnl": 111289.956,
+          "unrealized_pnl": 118739.956,
           "leverage": 10
         },
         {
           "coin": "VVV",
           "side": "short",
-          "notional": 396508.11,
+          "notional": 399862.14,
           "entry_px": 25.5134,
-          "unrealized_pnl": -104450.217823,
+          "unrealized_pnl": -107804.247423,
           "leverage": 3
         },
         {
           "coin": "NEAR",
           "side": "short",
-          "notional": 252730.0,
+          "notional": 250830.0,
           "entry_px": 5.02214,
-          "unrealized_pnl": 249484.888489,
+          "unrealized_pnl": 251384.888489,
           "leverage": 10
         },
         {
           "coin": "ENA",
           "side": "short",
-          "notional": 227134.27,
+          "notional": 228166.57,
           "entry_px": 0.11362,
-          "unrealized_pnl": -15800.642521,
+          "unrealized_pnl": -16832.944186,
           "leverage": 10
         },
         {
           "coin": "USELESS",
           "side": "short",
-          "notional": 153530.92,
+          "notional": 150718.95,
           "entry_px": 0.111364,
-          "unrealized_pnl": 18625.198756,
+          "unrealized_pnl": 21437.159933,
           "leverage": 3
         },
         {
           "coin": "ZRO",
           "side": "short",
-          "notional": 123382.42,
+          "notional": 122457.45,
           "entry_px": 0.65555,
-          "unrealized_pnl": 18623.760598,
+          "unrealized_pnl": 19548.727998,
           "leverage": 5
         },
         {
           "coin": "HYPE",
           "side": "short",
-          "notional": 50283.19,
+          "notional": 50365.88,
           "entry_px": 69.4126,
-          "unrealized_pnl": -372.72168,
+          "unrealized_pnl": -455.41128,
           "leverage": 10
         },
         {
           "coin": "ETHFI",
           "side": "short",
-          "notional": 34733.27,
+          "notional": 34741.89,
           "entry_px": 0.47116,
-          "unrealized_pnl": 16042.426068,
+          "unrealized_pnl": 16033.804716,
           "leverage": 5
         }
       ],
-      "total_notional": 2347317.18
+      "total_notional": 2341962.88
     },
     {
       "address": "0x856c35038594767646266bc7fd68dc26480e910d",
       "display_name": null,
-      "account_value": 195994.740004,
+      "account_value": 196793.574176,
       "positions": [
         {
           "coin": "BTC",
           "side": "short",
-          "notional": 909444.57,
+          "notional": 914070.43,
           "entry_px": 66490.6,
-          "unrealized_pnl": 320861.10495,
+          "unrealized_pnl": 316235.24245,
           "leverage": 20
         },
         {
           "coin": "ENA",
           "side": "short",
-          "notional": 178984.89,
+          "notional": 179864.64,
           "entry_px": 0.110271,
-          "unrealized_pnl": -17298.871396,
+          "unrealized_pnl": -18178.620196,
           "leverage": 10
         },
         {
           "coin": "BNB",
           "side": "short",
-          "notional": 136490.8,
+          "notional": 137230.32,
           "entry_px": 579.952,
-          "unrealized_pnl": 35062.64334,
+          "unrealized_pnl": 34323.12834,
           "leverage": 5
         },
         {
           "coin": "SOL",
           "side": "long",
-          "notional": 48987.54,
+          "notional": 49605.8,
           "entry_px": 80.9431,
-          "unrealized_pnl": -18005.85541,
+          "unrealized_pnl": -17387.59339,
           "leverage": 20
         },
         {
           "coin": "ETH",
           "side": "short",
-          "notional": 44628.49,
+          "notional": 45278.43,
           "entry_px": 1676.34,
-          "unrealized_pnl": 2742.334158,
+          "unrealized_pnl": 2092.390958,
           "leverage": 20
         },
         {
           "coin": "LIT",
           "side": "long",
-          "notional": 37639.64,
+          "notional": 38510.46,
           "entry_px": 4.276217,
-          "unrealized_pnl": -30561.757016,
+          "unrealized_pnl": -29690.941616,
           "leverage": 3
         },
         {
           "coin": "SUI",
           "side": "long",
-          "notional": 35726.98,
+          "notional": 36147.94,
           "entry_px": 1.05139,
-          "unrealized_pnl": -33105.575908,
+          "unrealized_pnl": -32684.61924,
           "leverage": 10
         },
         {
           "coin": "HYPE",
           "side": "short",
-          "notional": 29588.86,
+          "notional": 29645.57,
           "entry_px": 82.4584,
-          "unrealized_pnl": 5310.030899,
+          "unrealized_pnl": 5253.318079,
           "leverage": 3
         },
         {
           "coin": "ZEC",
           "side": "long",
-          "notional": 23776.0,
+          "notional": 23446.46,
           "entry_px": 509.8619,
-          "unrealized_pnl": 12023.683217,
+          "unrealized_pnl": 11694.141977,
           "leverage": 5
         },
         {
           "coin": "TAO",
           "side": "long",
-          "notional": 23123.57,
+          "notional": 23110.31,
           "entry_px": 244.396,
-          "unrealized_pnl": -12890.51112,
+          "unrealized_pnl": -12903.77343,
           "leverage": 5
         },
         {
           "coin": "ASTER",
           "side": "short",
-          "notional": 22552.97,
+          "notional": 22594.32,
           "entry_px": 0.687241,
-          "unrealized_pnl": 16916.673059,
+          "unrealized_pnl": 16875.322019,
           "leverage": 3
         },
         {
           "coin": "FARTCOIN",
           "side": "long",
-          "notional": 17802.19,
+          "notional": 17915.58,
           "entry_px": 0.06338,
-          "unrealized_pnl": -1110.606109,
+          "unrealized_pnl": -997.216389,
           "leverage": 5
         },
         {
           "coin": "XPL",
           "side": "short",
-          "notional": 9675.94,
+          "notional": 9724.53,
           "entry_px": 0.093251,
-          "unrealized_pnl": 28080.09929,
+          "unrealized_pnl": 28031.51309,
           "leverage": 5
         },
         {
           "coin": "PUMP",
           "side": "long",
-          "notional": 4953.0,
+          "notional": 4989.61,
           "entry_px": 0.002458,
-          "unrealized_pnl": 1620.081692,
+          "unrealized_pnl": 1656.690209,
           "leverage": 5
         },
         {
           "coin": "UNI",
           "side": "short",
-          "notional": 2170.71,
+          "notional": 2176.12,
           "entry_px": 7.52536,
-          "unrealized_pnl": 1239.032202,
+          "unrealized_pnl": 1233.626719,
           "leverage": 10
         },
         {
           "coin": "PAXG",
           "side": "long",
-          "notional": 1562.36,
+          "notional": 1561.96,
           "entry_px": 4071.524,
-          "unrealized_pnl": -225.037271,
+          "unrealized_pnl": -225.4372,
           "leverage": 5
         },
         {
           "coin": "MELANIA",
           "side": "short",
-          "notional": 230.16,
+          "notional": 232.12,
           "entry_px": 0.47508,
-          "unrealized_pnl": 2359.77232,
+          "unrealized_pnl": 2357.80978,
           "leverage": 3
         },
         {
           "coin": "XRP",
           "side": "short",
-          "notional": 219.72,
+          "notional": 220.59,
           "entry_px": 1.081744,
-          "unrealized_pnl": 102.64459,
+          "unrealized_pnl": 101.76549,
           "leverage": 10
         },
         {
           "coin": "TRUMP",
           "side": "short",
-          "notional": 194.72,
+          "notional": 197.36,
           "entry_px": 6.12499,
-          "unrealized_pnl": 1440.040331,
+          "unrealized_pnl": 1437.395352,
           "leverage": 3
         },
         {
           "coin": "BERA",
           "side": "long",
-          "notional": 139.48,
+          "notional": 141.99,
           "entry_px": 2.63242,
-          "unrealized_pnl": -5316.21245,
+          "unrealized_pnl": -5313.704725,
           "leverage": 5
         },
         {
           "coin": "APT",
           "side": "short",
-          "notional": 120.71,
+          "notional": 121.01,
           "entry_px": 5.6917,
-          "unrealized_pnl": 2028.318995,
+          "unrealized_pnl": 2028.016939,
           "leverage": 10
         },
         {
           "coin": "SPX",
           "side": "short",
-          "notional": 57.18,
+          "notional": 57.15,
           "entry_px": 1.05809,
-          "unrealized_pnl": 167.13553,
+          "unrealized_pnl": 167.16945,
           "leverage": 5
         },
         {
           "coin": "LAYER",
           "side": "short",
-          "notional": 30.33,
+          "notional": 30.44,
           "entry_px": 0.196106,
-          "unrealized_pnl": 147.33979,
+          "unrealized_pnl": 147.237412,
           "leverage": 3
         },
         {
           "coin": "MOVE",
           "side": "short",
-          "notional": 16.2,
+          "notional": 16.3,
           "entry_px": 0.071702,
-          "unrealized_pnl": 308.250455,
+          "unrealized_pnl": 308.150905,
           "leverage": 3
         },
         {
           "coin": "WLFI",
           "side": "short",
-          "notional": 5.17,
+          "notional": 5.27,
           "entry_px": 0.202418,
-          "unrealized_pnl": 162.833069,
+          "unrealized_pnl": 162.732639,
           "leverage": 5
         },
         {
           "coin": "DOGE",
           "side": "short",
-          "notional": 3.91,
+          "notional": 3.92,
           "entry_px": 0.090679,
-          "unrealized_pnl": 3.798055,
+          "unrealized_pnl": 3.785305,
           "leverage": 10
         },
         {
@@ -4339,7 +4339,7 @@
           "side": "short",
           "notional": 0.71,
           "entry_px": 0.25009,
-          "unrealized_pnl": 17.448684,
+          "unrealized_pnl": 17.445054,
           "leverage": 3
         },
         {
@@ -4347,339 +4347,363 @@
           "side": "short",
           "notional": 0.7,
           "entry_px": 0.481605,
-          "unrealized_pnl": 12.300006,
+          "unrealized_pnl": 12.303273,
           "leverage": 3
         }
       ],
-      "total_notional": 1528127.5
+      "total_notional": 1536900.04
     },
     {
-      "address": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+      "address": "0x484bc1608211d0604bf70bae72792a56884562f8",
       "display_name": null,
-      "account_value": 421461.442165,
+      "account_value": 145308.501807,
       "positions": [
         {
           "coin": "BTC",
           "side": "short",
-          "notional": 504315.37,
-          "entry_px": 49163.7,
-          "unrealized_pnl": 141.058187,
-          "leverage": 3
+          "notional": 706916.47,
+          "entry_px": 76875.0,
+          "unrealized_pnl": 393168.692789,
+          "leverage": 5
         },
         {
-          "coin": "ETH",
+          "coin": "FET",
           "side": "long",
-          "notional": 98286.16,
-          "entry_px": 1580.45,
-          "unrealized_pnl": -71.870615,
+          "notional": 748.66,
+          "entry_px": 0.188442,
+          "unrealized_pnl": -1240.923898,
+          "leverage": 5
+        }
+      ],
+      "total_notional": 707665.13
+    },
+    {
+      "address": "0xf5d81a135f756ca16544e53c20fc20643ec3ad53",
+      "display_name": null,
+      "account_value": 422692.751303,
+      "positions": [
+        {
+          "coin": "BTC",
+          "side": "long",
+          "notional": 124087.86,
+          "entry_px": 49400.5,
+          "unrealized_pnl": -1.384995,
           "leverage": 3
         },
         {
           "coin": "ZEC",
-          "side": "short",
-          "notional": 64220.99,
-          "entry_px": 1027.0081,
-          "unrealized_pnl": -279.460821,
+          "side": "long",
+          "notional": 59526.54,
+          "entry_px": 1015.3143,
+          "unrealized_pnl": 110.347341,
           "leverage": 3
         },
         {
           "coin": "SOL",
           "side": "long",
-          "notional": 24967.87,
-          "entry_px": 59.1775,
-          "unrealized_pnl": 4.402774,
+          "notional": 28543.44,
+          "entry_px": 59.6927,
+          "unrealized_pnl": 115.349473,
+          "leverage": 3
+        },
+        {
+          "coin": "ETH",
+          "side": "short",
+          "notional": 10084.72,
+          "entry_px": 1602.85,
+          "unrealized_pnl": 3.465823,
           "leverage": 3
         },
         {
           "coin": "HYPE",
           "side": "long",
-          "notional": 17854.83,
-          "entry_px": 69.8647,
-          "unrealized_pnl": 12.079622,
-          "leverage": 3
-        },
-        {
-          "coin": "VVV",
-          "side": "long",
-          "notional": 9162.49,
-          "entry_px": 34.45,
-          "unrealized_pnl": 47.35446,
+          "notional": 9613.11,
+          "entry_px": 69.9865,
+          "unrealized_pnl": 8.163548,
           "leverage": 3
         },
         {
           "coin": "BABY",
           "side": "short",
-          "notional": 7178.71,
-          "entry_px": 0.004831,
-          "unrealized_pnl": 91.335432,
+          "notional": 7604.36,
+          "entry_px": 0.00483,
+          "unrealized_pnl": -110.670353,
+          "leverage": 3
+        },
+        {
+          "coin": "VVV",
+          "side": "short",
+          "notional": 5670.7,
+          "entry_px": 34.801,
+          "unrealized_pnl": -21.10014,
           "leverage": 3
         },
         {
           "coin": "MEME",
           "side": "short",
-          "notional": 6941.71,
+          "notional": 4848.79,
           "entry_px": 0.000399,
-          "unrealized_pnl": 228.26144,
-          "leverage": 3
-        },
-        {
-          "coin": "NEAR",
-          "side": "short",
-          "notional": 2865.05,
-          "entry_px": 2.52669,
-          "unrealized_pnl": 0.22093,
-          "leverage": 3
-        },
-        {
-          "coin": "UMA",
-          "side": "long",
-          "notional": 2795.61,
-          "entry_px": 0.20998,
-          "unrealized_pnl": 45.189297,
-          "leverage": 3
-        },
-        {
-          "coin": "NOT",
-          "side": "short",
-          "notional": 2737.71,
-          "entry_px": 0.000289,
-          "unrealized_pnl": 123.493154,
-          "leverage": 3
-        },
-        {
-          "coin": "APE",
-          "side": "short",
-          "notional": 2600.69,
-          "entry_px": 0.04818,
-          "unrealized_pnl": 62.617506,
-          "leverage": 3
-        },
-        {
-          "coin": "WLFI",
-          "side": "short",
-          "notional": 2582.73,
-          "entry_px": 0.006241,
-          "unrealized_pnl": 2.976264,
-          "leverage": 3
-        },
-        {
-          "coin": "STABLE",
-          "side": "short",
-          "notional": 2323.16,
-          "entry_px": 0.01203,
-          "unrealized_pnl": 11.76109,
+          "unrealized_pnl": 172.415427,
           "leverage": 3
         },
         {
           "coin": "WLD",
           "side": "short",
-          "notional": 2041.72,
-          "entry_px": 0.22576,
-          "unrealized_pnl": 1.831279,
+          "notional": 4781.29,
+          "entry_px": 0.22478,
+          "unrealized_pnl": -33.325807,
           "leverage": 3
         },
         {
-          "coin": "XRP",
+          "coin": "NEAR",
           "side": "short",
-          "notional": 2029.05,
-          "entry_px": 0.737744,
-          "unrealized_pnl": 1.222516,
+          "notional": 3125.59,
+          "entry_px": 2.50793,
+          "unrealized_pnl": -0.454205,
           "leverage": 3
         },
         {
-          "coin": "BNB",
+          "coin": "NOT",
           "side": "short",
-          "notional": 1525.92,
-          "entry_px": 461.485,
-          "unrealized_pnl": 0.215136,
+          "notional": 2982.37,
+          "entry_px": 0.000288,
+          "unrealized_pnl": 50.075769,
           "leverage": 3
         },
         {
-          "coin": "PUMP",
+          "coin": "APE",
           "side": "short",
-          "notional": 1525.44,
-          "entry_px": 0.003648,
-          "unrealized_pnl": -1.980468,
+          "notional": 2621.15,
+          "entry_px": 0.04818,
+          "unrealized_pnl": 42.165719,
           "leverage": 3
         },
         {
-          "coin": "TAO",
+          "coin": "STABLE",
           "side": "short",
-          "notional": 1381.21,
-          "entry_px": 145.803,
-          "unrealized_pnl": -97.85007,
+          "notional": 2316.37,
+          "entry_px": 0.01203,
+          "unrealized_pnl": 18.55396,
+          "leverage": 3
+        },
+        {
+          "coin": "UMA",
+          "side": "long",
+          "notional": 2272.31,
+          "entry_px": 0.21018,
+          "unrealized_pnl": 67.300759,
+          "leverage": 3
+        },
+        {
+          "coin": "WLFI",
+          "side": "short",
+          "notional": 1915.85,
+          "entry_px": 0.006292,
+          "unrealized_pnl": -18.941876,
           "leverage": 3
         },
         {
           "coin": "ZETA",
           "side": "long",
-          "notional": 1361.42,
-          "entry_px": 0.02225,
-          "unrealized_pnl": -13.780182,
+          "notional": 1480.29,
+          "entry_px": 0.02224,
+          "unrealized_pnl": 10.542395,
+          "leverage": 3
+        },
+        {
+          "coin": "XRP",
+          "side": "long",
+          "notional": 1407.22,
+          "entry_px": 0.739251,
+          "unrealized_pnl": 1.897362,
+          "leverage": 3
+        },
+        {
+          "coin": "TAO",
+          "side": "short",
+          "notional": 1380.42,
+          "entry_px": 145.803,
+          "unrealized_pnl": -97.05789,
           "leverage": 3
         },
         {
           "coin": "INIT",
           "side": "short",
-          "notional": 1332.51,
+          "notional": 1368.35,
           "entry_px": 0.185212,
-          "unrealized_pnl": -65.845156,
+          "unrealized_pnl": -101.681516,
+          "leverage": 3
+        },
+        {
+          "coin": "BNB",
+          "side": "long",
+          "notional": 1297.58,
+          "entry_px": 462.931,
+          "unrealized_pnl": 2.764238,
           "leverage": 3
         },
         {
           "coin": "AAVE",
           "side": "short",
-          "notional": 1325.47,
-          "entry_px": 92.909,
-          "unrealized_pnl": -4.307626,
+          "notional": 1164.23,
+          "entry_px": 94.8036,
+          "unrealized_pnl": 0.905552,
           "leverage": 3
         },
         {
           "coin": "SKR",
           "side": "long",
-          "notional": 1074.73,
+          "notional": 1083.31,
           "entry_px": 0.008503,
-          "unrealized_pnl": 32.837903,
-          "leverage": 3
-        },
-        {
-          "coin": "FARTCOIN",
-          "side": "short",
-          "notional": 983.11,
-          "entry_px": 0.05973,
-          "unrealized_pnl": 1.257507,
-          "leverage": 3
-        },
-        {
-          "coin": "PAXG",
-          "side": "short",
-          "notional": 960.91,
-          "entry_px": 3557.688,
-          "unrealized_pnl": -0.33008,
-          "leverage": 3
-        },
-        {
-          "coin": "STRK",
-          "side": "short",
-          "notional": 870.27,
-          "entry_px": 0.07561,
-          "unrealized_pnl": -0.11447,
-          "leverage": 3
-        },
-        {
-          "coin": "USELESS",
-          "side": "long",
-          "notional": 658.37,
-          "entry_px": 0.099095,
-          "unrealized_pnl": 1.264343,
+          "unrealized_pnl": 41.415143,
           "leverage": 3
         },
         {
           "coin": "kPEPE",
           "side": "short",
-          "notional": 499.33,
-          "entry_px": 0.003731,
-          "unrealized_pnl": 0.398387,
+          "notional": 1064.33,
+          "entry_px": 0.003724,
+          "unrealized_pnl": -0.799272,
+          "leverage": 3
+        },
+        {
+          "coin": "PAXG",
+          "side": "short",
+          "notional": 498.12,
+          "entry_px": 3558.8,
+          "unrealized_pnl": 0.112,
+          "leverage": 3
+        },
+        {
+          "coin": "FARTCOIN",
+          "side": "long",
+          "notional": 458.36,
+          "entry_px": 0.0597,
+          "unrealized_pnl": 2.547113,
           "leverage": 3
         },
         {
           "coin": "XPL",
+          "side": "long",
+          "notional": 323.11,
+          "entry_px": 0.024016,
+          "unrealized_pnl": 0.026613,
+          "leverage": 3
+        },
+        {
+          "coin": "STRK",
           "side": "short",
-          "notional": 357.39,
-          "entry_px": 0.023928,
-          "unrealized_pnl": 0.462094,
+          "notional": 210.84,
+          "entry_px": 0.07735,
+          "unrealized_pnl": -1.410989,
+          "leverage": 3
+        },
+        {
+          "coin": "USELESS",
+          "side": "short",
+          "notional": 115.24,
+          "entry_px": 0.097559,
+          "unrealized_pnl": 0.073284,
           "leverage": 3
         },
         {
           "coin": "ONDO",
           "side": "short",
-          "notional": 91.34,
+          "notional": 91.33,
           "entry_px": 0.20195,
-          "unrealized_pnl": 45.78497,
+          "unrealized_pnl": 45.79855,
+          "leverage": 3
+        },
+        {
+          "coin": "PUMP",
+          "side": "long",
+          "notional": 58.33,
+          "entry_px": 0.003692,
+          "unrealized_pnl": -0.1902,
           "leverage": 3
         },
         {
           "coin": "ENA",
           "side": "long",
-          "notional": 15.14,
+          "notional": 15.21,
           "entry_px": 0.119441,
-          "unrealized_pnl": 0.325919,
+          "unrealized_pnl": 0.400319,
           "leverage": 3
         },
         {
           "coin": "DOGE",
           "side": "short",
-          "notional": 13.66,
+          "notional": 13.71,
           "entry_px": 0.078685,
-          "unrealized_pnl": 9.708633,
+          "unrealized_pnl": 9.664083,
           "leverage": 3
         },
         {
           "coin": "UNI",
           "side": "short",
-          "notional": 8.14,
+          "notional": 8.16,
           "entry_px": 4.287,
-          "unrealized_pnl": -0.85646,
+          "unrealized_pnl": -0.876741,
           "leverage": 3
         },
         {
           "coin": "MEGA",
           "side": "long",
-          "notional": 6.9,
+          "notional": 6.87,
           "entry_px": 0.04333,
-          "unrealized_pnl": -1.199605,
+          "unrealized_pnl": -1.229525,
           "leverage": 3
         },
         {
           "coin": "CHIP",
           "side": "short",
-          "notional": 6.13,
+          "notional": 6.2,
           "entry_px": 0.038816,
-          "unrealized_pnl": 4.85933,
+          "unrealized_pnl": 4.789146,
           "leverage": 3
         },
         {
           "coin": "LINK",
           "side": "long",
-          "notional": 3.69,
+          "notional": 3.71,
           "entry_px": 11.90754,
-          "unrealized_pnl": -2.265122,
+          "unrealized_pnl": -2.240872,
           "leverage": 3
         },
         {
           "coin": "SUI",
           "side": "long",
-          "notional": 3.66,
+          "notional": 3.7,
           "entry_px": 0.55863,
-          "unrealized_pnl": -0.086497,
+          "unrealized_pnl": -0.043416,
           "leverage": 3
         },
         {
           "coin": "ARB",
           "side": "short",
-          "notional": 3.58,
+          "notional": 3.6,
           "entry_px": 0.16883,
-          "unrealized_pnl": 2.83632,
+          "unrealized_pnl": 2.8158,
           "leverage": 3
         },
         {
           "coin": "PONS",
           "side": "short",
-          "notional": 2.59,
+          "notional": 2.67,
           "entry_px": 0.11636,
-          "unrealized_pnl": 0.20736,
+          "unrealized_pnl": 0.12264,
           "leverage": 3
         },
         {
           "coin": "TRUMP",
           "side": "long",
-          "notional": 0.51,
+          "notional": 0.52,
           "entry_px": 2.0514,
-          "unrealized_pnl": -0.925288,
+          "unrealized_pnl": -0.918351,
           "leverage": 3
         }
       ],
-      "total_notional": 766915.27
+      "total_notional": 282059.86
     }
   ]
 }
